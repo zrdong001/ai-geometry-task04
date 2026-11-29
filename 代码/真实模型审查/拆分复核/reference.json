@@ -1,0 +1,52 @@
+{
+  "originalSha256": "3e68e8f299e8600c2aeba39ed44b7f6142fdc14a277001e941d1e2fcb54c76e2",
+  "sourceSha256": "95c75a2aacfeedc365433d6b32795f1fbf6fec954572a0a8f9a9592a28a0dba4",
+  "inputSha256": "107bb20c0e397461b31c63966d96ac03530d16b8aa97ad5ce2f599de8e8ffcc0",
+  "chairOrientedTriangleMultisetSha256": "bd926b7e5d0fec73d8f83b9725052433f7aadcf4f02a437c8eeeb693b08a0237",
+  "derivedChairOrientedTriangleMultisetSha256": "bd926b7e5d0fec73d8f83b9725052433f7aadcf4f02a437c8eeeb693b08a0237",
+  "chairTriangleCount": 176,
+  "otherMeshCountIdentical": 17,
+  "fragmentFaceCounts": [
+    10,
+    10,
+    10,
+    11,
+    50,
+    85
+  ],
+  "candidateCount": 14,
+  "groups": [
+    [
+      "P005",
+      "P008",
+      "P010",
+      "P011",
+      "P012",
+      "P013"
+    ]
+  ],
+  "uncertain": [],
+  "excluded": [
+    "P001",
+    "P002",
+    "P003",
+    "P004",
+    "P006",
+    "P007",
+    "P009",
+    "P014"
+  ],
+  "expected": {
+    "statuses": {
+      "count": "通过",
+      "footprint": "通过",
+      "doorClearance": "不通过",
+      "wallPenetration": "通过"
+    },
+    "overall": "不通过",
+    "count": 1,
+    "minimumM": 0.4699997901916504,
+    "wallVolumeM3": 0.0
+  },
+  "doorToleranceM": 1e-06
+}

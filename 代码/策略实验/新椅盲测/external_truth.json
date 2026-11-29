@@ -1,0 +1,108 @@
+{
+  "cases": [
+    {
+      "id": "E01",
+      "title": "木椅单体",
+      "groups": [
+        [
+          "n010b9ba",
+          "n1991da0",
+          "n393a013",
+          "n467c1d4",
+          "n4f3e0af",
+          "n5227a31",
+          "n52946d7",
+          "n617d190",
+          "n725cdaf",
+          "n83083cc",
+          "n8a0aeca",
+          "na5459d6",
+          "nd93cc92",
+          "nedbce78"
+        ]
+      ],
+      "uncertain": [],
+      "count": 1,
+      "minimumM": 1.831747799,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "通过"
+    },
+    {
+      "id": "E02",
+      "title": "办公椅单体",
+      "groups": [
+        [
+          "n0b6ee8d",
+          "n361d593",
+          "n60b3972",
+          "nc5ae804",
+          "ned9a5e5"
+        ]
+      ],
+      "uncertain": [],
+      "count": 1,
+      "minimumM": 0.693293468,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "不通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "不通过"
+    },
+    {
+      "id": "E03",
+      "title": "两把相邻的木椅",
+      "groups": [
+        [
+          "n09087d9",
+          "n269c62f",
+          "n27f2c5b",
+          "n38b3a24",
+          "n4e05cdd",
+          "n4f0093a",
+          "na71234f",
+          "nacfaff1",
+          "nb93a9f7",
+          "nd1a2296",
+          "ne942264",
+          "neacaa1e",
+          "nebb1bed",
+          "nfafb42b"
+        ],
+        [
+          "n0ed27b0",
+          "n10a9185",
+          "n180ae01",
+          "n19096f2",
+          "n196e041",
+          "n2f1f4d6",
+          "n6300e00",
+          "n7bfc960",
+          "n8d8131e",
+          "na228c24",
+          "na3ffe34",
+          "ndb04924",
+          "nf0853a7",
+          "nf944af2"
+        ]
+      ],
+      "uncertain": [],
+      "count": 2,
+      "minimumM": 1.05,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "通过"
+    }
+  ],
+  "inputSha256": "9aec82f60a8240a8e79ea25509a79318d0f5c21bd1ede1fc856fa96ced6bb2c9"
+}

@@ -1,0 +1,1071 @@
+{
+  "predictionSealSha256": "89c20ad7abeff1c4c6e9561dcbc93946d3f0848a260fbf4078cf10b16f2b5d5d",
+  "metrics": {
+    "all": {
+      "ai": {
+        "cases": 11,
+        "groupCorrect": 11,
+        "countCorrect": 11,
+        "checkCorrect": 44,
+        "checkTotal": 44,
+        "overallCorrect": 11,
+        "falsePass": 0,
+        "falseReject": 0,
+        "unknownOverall": 2,
+        "correctAbstain": 2,
+        "unnecessaryAbstain": 0,
+        "unknownAsPass": 0,
+        "byCheck": {
+          "count": 11,
+          "footprint": 11,
+          "doorClearance": 11,
+          "wallPenetration": 11
+        }
+      },
+      "rule": {
+        "cases": 11,
+        "groupCorrect": 3,
+        "countCorrect": 7,
+        "checkCorrect": 23,
+        "checkTotal": 44,
+        "overallCorrect": 6,
+        "falsePass": 0,
+        "falseReject": 0,
+        "unknownOverall": 5,
+        "correctAbstain": 1,
+        "unnecessaryAbstain": 4,
+        "unknownAsPass": 0,
+        "byCheck": {
+          "count": 9,
+          "footprint": 4,
+          "doorClearance": 6,
+          "wallPenetration": 4
+        }
+      }
+    },
+    "designed": {
+      "ai": {
+        "cases": 8,
+        "groupCorrect": 8,
+        "countCorrect": 8,
+        "checkCorrect": 32,
+        "checkTotal": 32,
+        "overallCorrect": 8,
+        "falsePass": 0,
+        "falseReject": 0,
+        "unknownOverall": 2,
+        "correctAbstain": 2,
+        "unnecessaryAbstain": 0,
+        "unknownAsPass": 0,
+        "byCheck": {
+          "count": 8,
+          "footprint": 8,
+          "doorClearance": 8,
+          "wallPenetration": 8
+        }
+      },
+      "rule": {
+        "cases": 8,
+        "groupCorrect": 1,
+        "countCorrect": 4,
+        "checkCorrect": 13,
+        "checkTotal": 32,
+        "overallCorrect": 3,
+        "falsePass": 0,
+        "falseReject": 0,
+        "unknownOverall": 5,
+        "correctAbstain": 1,
+        "unnecessaryAbstain": 4,
+        "unknownAsPass": 0,
+        "byCheck": {
+          "count": 6,
+          "footprint": 2,
+          "doorClearance": 3,
+          "wallPenetration": 2
+        }
+      }
+    },
+    "external": {
+      "ai": {
+        "cases": 3,
+        "groupCorrect": 3,
+        "countCorrect": 3,
+        "checkCorrect": 12,
+        "checkTotal": 12,
+        "overallCorrect": 3,
+        "falsePass": 0,
+        "falseReject": 0,
+        "unknownOverall": 0,
+        "correctAbstain": 0,
+        "unnecessaryAbstain": 0,
+        "unknownAsPass": 0,
+        "byCheck": {
+          "count": 3,
+          "footprint": 3,
+          "doorClearance": 3,
+          "wallPenetration": 3
+        }
+      },
+      "rule": {
+        "cases": 3,
+        "groupCorrect": 2,
+        "countCorrect": 3,
+        "checkCorrect": 10,
+        "checkTotal": 12,
+        "overallCorrect": 3,
+        "falsePass": 0,
+        "falseReject": 0,
+        "unknownOverall": 0,
+        "correctAbstain": 0,
+        "unnecessaryAbstain": 0,
+        "unknownAsPass": 0,
+        "byCheck": {
+          "count": 3,
+          "footprint": 2,
+          "doorClearance": 3,
+          "wallPenetration": 2
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "H01",
+      "truth": {
+        "title": "一把靠背椅及一件低矮方台",
+        "overall": "信息不足",
+        "count": 1,
+        "minimumM": 1.6352752061961926,
+        "statuses": {
+          "count": "通过",
+          "footprint": "信息不足",
+          "doorClearance": "信息不足",
+          "wallPenetration": "信息不足"
+        },
+        "id": "H01",
+        "cohort": "designed",
+        "designId": "c0e5279939b25d",
+        "groups": [
+          [
+            "n9247"
+          ]
+        ],
+        "uncertain": [
+          "n6452"
+        ]
+      },
+      "runs": {
+        "ai": {
+          "groups": [
+            [
+              "n9247"
+            ]
+          ],
+          "uncertain": [
+            "n6452"
+          ],
+          "reason": "n9247 的四条落地腿承托约 0.43 × 0.44 米的座面，两根后柱之间有靠背。n6452 的 0.41 米方板由居中的短柱和底盘承托，板面高 0.453 米。这种几何既可作凳面也可作小几台面，用途待定。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": 1.6352752040502396,
+          "count": 1,
+          "countComplete": false
+        },
+        "rule": {
+          "groups": [
+            [
+              "n6452"
+            ],
+            [
+              "n9247"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "不通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.3999999985098839,
+          "count": 2,
+          "countComplete": true
+        }
+      },
+      "groupMatch": {
+        "ai": true,
+        "rule": false
+      }
+    },
+    {
+      "id": "H02",
+      "truth": {
+        "title": "木椅单体",
+        "overall": "通过",
+        "count": 1,
+        "minimumM": 1.831747799,
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "通过",
+          "wallPenetration": "通过"
+        },
+        "id": "H02",
+        "cohort": "external",
+        "designId": "E01",
+        "groups": [
+          [
+            "n6389",
+            "n2847",
+            "n3594",
+            "n4247",
+            "n2894",
+            "n6036",
+            "n9234",
+            "n7441",
+            "n7453",
+            "n8399",
+            "n7473",
+            "n7065",
+            "n5336",
+            "n4121"
+          ]
+        ],
+        "uncertain": []
+      },
+      "runs": {
+        "ai": {
+          "groups": [
+            [
+              "n2847",
+              "n2894",
+              "n3594",
+              "n4121",
+              "n4247",
+              "n5336",
+              "n6036",
+              "n6389",
+              "n7065",
+              "n7441",
+              "n7453",
+              "n7473",
+              "n8399",
+              "n9234"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "0.40 米见方的厚板正压在四根高 0.38 米的角腿上。靠同一侧的两根立柱由上下两道横档连接，其余小杆在四腿间拼成低位撑架。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.831747797500012,
+          "count": 1,
+          "countComplete": true
+        },
+        "rule": {
+          "groups": [
+            [
+              "n2847",
+              "n2894",
+              "n3594",
+              "n4121",
+              "n4247",
+              "n5336",
+              "n6036",
+              "n6389",
+              "n7065",
+              "n7441",
+              "n7453",
+              "n7473",
+              "n8399",
+              "n9234"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.831747797500012,
+          "count": 1,
+          "countComplete": true
+        }
+      },
+      "groupMatch": {
+        "ai": true,
+        "rule": true
+      }
+    },
+    {
+      "id": "H03",
+      "truth": {
+        "title": "开敞边缘的一把五条板椅",
+        "overall": "不通过",
+        "count": 1,
+        "minimumM": 2.5263968413533133,
+        "statuses": {
+          "count": "通过",
+          "footprint": "不通过",
+          "doorClearance": "通过",
+          "wallPenetration": "通过"
+        },
+        "id": "H03",
+        "cohort": "designed",
+        "designId": "c6fd086e15e0c3",
+        "groups": [
+          [
+            "n7577",
+            "n2012",
+            "n5210",
+            "n1930",
+            "n7991",
+            "n7714"
+          ]
+        ],
+        "uncertain": []
+      },
+      "runs": {
+        "ai": {
+          "groups": [
+            [
+              "n1930",
+              "n2012",
+              "n5210",
+              "n7577",
+              "n7714",
+              "n7991"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "五块薄板的高度和 X 跨度相同，在 Y 向等距排列，均搭在 n7577 的两条纵梁上。梁下有四腿，后侧两根立柱连接靠背。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "不通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 2.5263968399750016,
+          "count": 1,
+          "countComplete": true
+        },
+        "rule": {
+          "groups": [],
+          "uncertain": [
+            "n7577"
+          ],
+          "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+          "statuses": {
+            "count": "信息不足",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": false
+        }
+      },
+      "groupMatch": {
+        "ai": true,
+        "rule": false
+      }
+    },
+    {
+      "id": "H04",
+      "truth": {
+        "title": "两把朝向不同的四腿靠背椅",
+        "overall": "通过",
+        "count": 2,
+        "minimumM": 1.77,
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "通过",
+          "wallPenetration": "通过"
+        },
+        "id": "H04",
+        "cohort": "designed",
+        "designId": "c981944b6e1ed0",
+        "groups": [
+          [
+            "n7977"
+          ],
+          [
+            "n1957",
+            "n5722"
+          ]
+        ],
+        "uncertain": []
+      },
+      "runs": {
+        "ai": {
+          "groups": [
+            [
+              "n1957",
+              "n5722"
+            ],
+            [
+              "n7977"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "n7977 自带四腿、座面和靠背。另一处四腿椅架 n5722 的四个腿顶均落在 n1957 的板面投影内，腿顶高 0.430 米，板底高 0.424 米。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.7700000032782555,
+          "count": 2,
+          "countComplete": true
+        },
+        "rule": {
+          "groups": [
+            [
+              "n1957",
+              "n5722"
+            ],
+            [
+              "n7977"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.7700000032782555,
+          "count": 2,
+          "countComplete": true
+        }
+      },
+      "groupMatch": {
+        "ai": true,
+        "rule": true
+      }
+    },
+    {
+      "id": "H05",
+      "truth": {
+        "title": "伸出座板的扶手与旁侧开架柜",
+        "overall": "不通过",
+        "count": 1,
+        "minimumM": 0.673,
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "不通过",
+          "wallPenetration": "通过"
+        },
+        "id": "H05",
+        "cohort": "designed",
+        "designId": "ccb2fd56821408",
+        "groups": [
+          [
+            "n1961",
+            "n2947"
+          ]
+        ],
+        "uncertain": []
+      },
+      "runs": {
+        "ai": {
+          "groups": [
+            [
+              "n1961",
+              "n2947"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "n1961 具备四腿、座面和靠背。n2947 的两条下横杆穿过该椅座面下方，其上两侧对称窄板高 0.638 米，形状与位置符合扶手。n3794 高 1.542 米，有通高侧板、背板及多层横板，可排除为搁架。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "不通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.6730000004172325,
+          "count": 1,
+          "countComplete": true
+        },
+        "rule": {
+          "groups": [
+            [
+              "n1961"
+            ]
+          ],
+          "uncertain": [
+            "n3794"
+          ],
+          "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "信息不足",
+            "doorClearance": "不通过",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "不通过",
+          "minimumM": 0.7849999964237213,
+          "count": 1,
+          "countComplete": false
+        }
+      },
+      "groupMatch": {
+        "ai": true,
+        "rule": false
+      }
+    },
+    {
+      "id": "H06",
+      "truth": {
+        "title": "办公椅单体",
+        "overall": "不通过",
+        "count": 1,
+        "minimumM": 0.693293468,
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "不通过",
+          "wallPenetration": "通过"
+        },
+        "id": "H06",
+        "cohort": "external",
+        "designId": "E02",
+        "groups": [
+          [
+            "n7557",
+            "n2973",
+            "n7586",
+            "n5216",
+            "n7953"
+          ]
+        ],
+        "uncertain": []
+      },
+      "runs": {
+        "ai": {
+          "groups": [
+            [
+              "n2973",
+              "n5216",
+              "n7557",
+              "n7586",
+              "n7953"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "n7586 的落地底座及中柱顶端与 n5216 的座下支柱在 0.238 米处对接。n5216 的宽座左右两边各接一组对称扶手，n7953 在座面后缘立起，宽度与座面相同。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "不通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.6932934697558661,
+          "count": 1,
+          "countComplete": true
+        },
+        "rule": {
+          "groups": [
+            [
+              "n5216"
+            ]
+          ],
+          "uncertain": [
+            "n7586"
+          ],
+          "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "信息不足",
+            "doorClearance": "不通过",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "不通过",
+          "minimumM": 0.7776062887019914,
+          "count": 1,
+          "countComplete": false
+        }
+      },
+      "groupMatch": {
+        "ai": true,
+        "rule": false
+      }
+    },
+    {
+      "id": "H07",
+      "truth": {
+        "title": "十字底脚旋转椅靠近左侧实墙",
+        "overall": "不通过",
+        "count": 1,
+        "minimumM": 0.9990640620100395,
+        "statuses": {
+          "count": "通过",
+          "footprint": "不通过",
+          "doorClearance": "通过",
+          "wallPenetration": "不通过"
+        },
+        "id": "H07",
+        "cohort": "designed",
+        "designId": "cacd4a2149f175",
+        "groups": [
+          [
+            "n1899",
+            "n4946"
+          ]
+        ],
+        "uncertain": []
+      },
+      "runs": {
+        "ai": {
+          "groups": [
+            [
+              "n1899",
+              "n4946"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "n1899 的十字形底座承托一根中柱。中柱与 n4946 的座面共用中心 (0.390, 2.755)，柱顶高 0.435 米，座底高 0.429 米。两根后柱及横板构成靠背。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "不通过",
+            "doorClearance": "通过",
+            "wallPenetration": "不通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.9990640593856345,
+          "count": 1,
+          "countComplete": true
+        },
+        "rule": {
+          "groups": [
+            [
+              "n4946"
+            ]
+          ],
+          "uncertain": [
+            "n1899"
+          ],
+          "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": 1.1031772290338917,
+          "count": 1,
+          "countComplete": false
+        }
+      },
+      "groupMatch": {
+        "ai": true,
+        "rule": false
+      }
+    },
+    {
+      "id": "H08",
+      "truth": {
+        "title": "双门洞旁的雪橇底椅",
+        "overall": "通过",
+        "count": 1,
+        "minimumM": 0.8,
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "通过",
+          "wallPenetration": "通过"
+        },
+        "id": "H08",
+        "cohort": "designed",
+        "designId": "c154f00932e43e",
+        "groups": [
+          [
+            "n5779",
+            "n2193",
+            "n7238"
+          ]
+        ],
+        "uncertain": []
+      },
+      "runs": {
+        "ai": {
+          "groups": [
+            [
+              "n2193",
+              "n5779",
+              "n7238"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "n5779 和 n2193 各有一条贴地纵杆及前低后高的立柱。左右框架分别与 n7238 的座板两边和后靠板两端相交，合成一把椅子。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 0.7999999970197678,
+          "count": 1,
+          "countComplete": true
+        },
+        "rule": {
+          "groups": [],
+          "uncertain": [
+            "n2193",
+            "n5779"
+          ],
+          "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+          "statuses": {
+            "count": "信息不足",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": false
+        }
+      },
+      "groupMatch": {
+        "ai": true,
+        "rule": false
+      }
+    },
+    {
+      "id": "H09",
+      "truth": {
+        "title": "仅见低踏台的局部候选清单",
+        "overall": "信息不足",
+        "count": 0,
+        "minimumM": null,
+        "statuses": {
+          "count": "信息不足",
+          "footprint": "信息不足",
+          "doorClearance": "信息不足",
+          "wallPenetration": "信息不足"
+        },
+        "id": "H09",
+        "cohort": "designed",
+        "designId": "cfa0ef2f391d9b",
+        "groups": [],
+        "uncertain": []
+      },
+      "runs": {
+        "ai": {
+          "groups": [],
+          "uncertain": [],
+          "reason": "唯一节点是贴地的 1.22 × 0.86 米矩形板，高仅 0.09 米，无单人座位轮廓或可配合的支承件，排除该板。清单标记为不完整，无法判断未导出的物品。",
+          "statuses": {
+            "count": "信息不足",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": false
+        },
+        "rule": {
+          "groups": [],
+          "uncertain": [
+            "n5180"
+          ],
+          "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+          "statuses": {
+            "count": "信息不足",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": false
+        }
+      },
+      "groupMatch": {
+        "ai": true,
+        "rule": false
+      }
+    },
+    {
+      "id": "H10",
+      "truth": {
+        "title": "并排的两把分半座面椅",
+        "overall": "通过",
+        "count": 2,
+        "minimumM": 1.866,
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "通过",
+          "wallPenetration": "通过"
+        },
+        "id": "H10",
+        "cohort": "designed",
+        "designId": "c89113a477c09b",
+        "groups": [
+          [
+            "n5884",
+            "n8049",
+            "n1686"
+          ],
+          [
+            "n5540",
+            "n2773",
+            "n6826"
+          ]
+        ],
+        "uncertain": []
+      },
+      "runs": {
+        "ai": {
+          "groups": [
+            [
+              "n1686",
+              "n5884",
+              "n8049"
+            ],
+            [
+              "n2773",
+              "n5540",
+              "n6826"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "两副四腿靠背架的 X 中心分别是 2.080 和 2.550 米。每组两块等宽半座板以相应椅架中心为对称轴，板底 0.425 米与架上横梁相接，中缝都为 0.018 米。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.86599999666214,
+          "count": 2,
+          "countComplete": true
+        },
+        "rule": {
+          "groups": [
+            [
+              "n2773"
+            ],
+            [
+              "n5540"
+            ],
+            [
+              "n5884"
+            ],
+            [
+              "n8049"
+            ]
+          ],
+          "uncertain": [
+            "n1686",
+            "n6826"
+          ],
+          "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": 1.86599999666214,
+          "count": 4,
+          "countComplete": false
+        }
+      },
+      "groupMatch": {
+        "ai": true,
+        "rule": false
+      }
+    },
+    {
+      "id": "H11",
+      "truth": {
+        "title": "两把相邻的木椅",
+        "overall": "通过",
+        "count": 2,
+        "minimumM": 1.05,
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "通过",
+          "wallPenetration": "通过"
+        },
+        "id": "H11",
+        "cohort": "external",
+        "designId": "E03",
+        "groups": [
+          [
+            "n7329",
+            "n8308",
+            "n1293",
+            "n9184",
+            "n4451",
+            "n1545",
+            "n2486",
+            "n7162",
+            "n5044",
+            "n7847",
+            "n5783",
+            "n5916",
+            "n1868",
+            "n2865"
+          ],
+          [
+            "n9764",
+            "n2396",
+            "n4999",
+            "n8946",
+            "n7064",
+            "n9302",
+            "n3083",
+            "n7236",
+            "n3528",
+            "n3902",
+            "n4602",
+            "n5794",
+            "n4918",
+            "n2518"
+          ]
+        ],
+        "uncertain": []
+      },
+      "runs": {
+        "ai": {
+          "groups": [
+            [
+              "n1293",
+              "n1545",
+              "n1868",
+              "n2486",
+              "n2865",
+              "n4451",
+              "n5044",
+              "n5783",
+              "n5916",
+              "n7162",
+              "n7329",
+              "n7847",
+              "n8308",
+              "n9184"
+            ],
+            [
+              "n2396",
+              "n2518",
+              "n3083",
+              "n3528",
+              "n3902",
+              "n4602",
+              "n4918",
+              "n4999",
+              "n5794",
+              "n7064",
+              "n7236",
+              "n8946",
+              "n9302",
+              "n9764"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "两块 0.40 米方座分占 Y 为 1.00–1.40 和 1.67–2.07 米的两个区间，各自盖住四根落地角腿。两组低位撑杆各在相应四腿之间连接，第一组靠背在小 X 侧，第二组在大 X 侧。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.0499999970197678,
+          "count": 2,
+          "countComplete": true
+        },
+        "rule": {
+          "groups": [
+            [
+              "n1293",
+              "n1545",
+              "n1868",
+              "n2486",
+              "n2865",
+              "n4451",
+              "n5044",
+              "n5783",
+              "n5916",
+              "n7162",
+              "n7329",
+              "n7847",
+              "n8308",
+              "n9184"
+            ],
+            [
+              "n2396",
+              "n2518",
+              "n3083",
+              "n3528",
+              "n3902",
+              "n4602",
+              "n4918",
+              "n4999",
+              "n5794",
+              "n7064",
+              "n7236",
+              "n8946",
+              "n9302",
+              "n9764"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.0499999970197678,
+          "count": 2,
+          "countComplete": true
+        }
+      },
+      "groupMatch": {
+        "ai": true,
+        "rule": true
+      }
+    }
+  ]
+}

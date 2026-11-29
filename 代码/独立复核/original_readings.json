@@ -1,0 +1,142 @@
+{
+  "archiveSha256": "0279e0c784b9d3c381934977feeb41f59bf9981754865800fc50c43bb4f46d6c",
+  "archiveBytes": 1977144,
+  "formats": {
+    "OBJ": {
+      "member": "AI-Geometry-Models/OBJ/AI_Geometry_Input.obj",
+      "memberSha256": "72751e4448aaafa388cf37ba8dbb4bd37c3309012bc63a2538d34f213930e8c7",
+      "roomNodeCount": 14,
+      "furniture": [
+        "C040"
+      ],
+      "separateFeet": 4,
+      "floorAreaM2": 19.2,
+      "chairBoundsXYXYM": [
+        0.47,
+        1.37,
+        0.93,
+        1.87
+      ],
+      "chairFootprintM2": 0.23,
+      "outsideFloorM2": 0.0,
+      "walls": [
+        {
+          "id": "C002",
+          "wall": "左墙",
+          "separatingGapM": 0.47,
+          "intersectionVolumeM3": 0
+        },
+        {
+          "id": "C003",
+          "wall": "后墙",
+          "separatingGapM": 2.13,
+          "intersectionVolumeM3": 0
+        },
+        {
+          "id": "C004",
+          "wall": "右墙",
+          "separatingGapM": 3.87,
+          "intersectionVolumeM3": 0
+        }
+      ],
+      "doorWall": "C002",
+      "doorSegmentM": [
+        [
+          0.0,
+          0.45
+        ],
+        [
+          0.0,
+          1.45
+        ]
+      ],
+      "nearestPairM": [
+        [
+          0.47,
+          1.37
+        ],
+        [
+          0.0,
+          1.37
+        ]
+      ],
+      "clearanceM": 0.47,
+      "shortfallM": 0.53,
+      "centerToDoorMidpointM": 0.968968523741,
+      "checks": {
+        "家具至少一件": "通过",
+        "占地位于地板内": "通过",
+        "距门至少1米": "不通过",
+        "穿墙检查": "通过"
+      }
+    },
+    "GLB": {
+      "member": "AI-Geometry-Models/GLTF/AI_Geometry_Input.glb",
+      "memberSha256": "3e68e8f299e8600c2aeba39ed44b7f6142fdc14a277001e941d1e2fcb54c76e2",
+      "roomNodeCount": 14,
+      "furniture": [
+        "C040"
+      ],
+      "separateFeet": 4,
+      "floorAreaM2": 19.199998855591,
+      "chairBoundsXYXYM": [
+        0.469999790192,
+        1.370000004768,
+        0.929999828339,
+        1.870000004768
+      ],
+      "chairFootprintM2": 0.230000019073,
+      "outsideFloorM2": 0.0,
+      "walls": [
+        {
+          "id": "C002",
+          "wall": "左墙",
+          "separatingGapM": 0.469999790192,
+          "intersectionVolumeM3": 0
+        },
+        {
+          "id": "C003",
+          "wall": "后墙",
+          "separatingGapM": 2.129999876022,
+          "intersectionVolumeM3": 0
+        },
+        {
+          "id": "C004",
+          "wall": "右墙",
+          "separatingGapM": 3.869999885559,
+          "intersectionVolumeM3": 0
+        }
+      ],
+      "doorWall": "C002",
+      "doorSegmentM": [
+        [
+          0.0,
+          0.450000047684
+        ],
+        [
+          0.0,
+          1.450000047684
+        ]
+      ],
+      "nearestPairM": [
+        [
+          0.469999790192,
+          1.370000004768
+        ],
+        [
+          0.0,
+          1.370000004768
+        ]
+      ],
+      "clearanceM": 0.469999790192,
+      "shortfallM": 0.530000209808,
+      "centerToDoorMidpointM": 0.968968356276,
+      "checks": {
+        "家具至少一件": "通过",
+        "占地位于地板内": "通过",
+        "距门至少1米": "不通过",
+        "穿墙检查": "通过"
+      }
+    }
+  }
+}

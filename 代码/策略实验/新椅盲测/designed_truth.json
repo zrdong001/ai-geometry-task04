@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "id": "c6fd086e15e0c3",
+      "title": "开敞边缘的一把五条板椅",
+      "rationale": "五条座面板分别建模，依次固定在两条共同支撑轨上，另有靠背和四腿。前部越出地面矩形的 y=0 边，这一侧为敞口。",
+      "groups": [
+        [
+          "nb7816006a954e",
+          "n402cbad43f139",
+          "n314111468dbe2",
+          "n906a513c9612c",
+          "n4d83400cb7cd3",
+          "n21c67edb551e2"
+        ]
+      ],
+      "uncertain": [],
+      "count": 1,
+      "minimumM": 2.5263968413533133,
+      "statuses": {
+        "count": "通过",
+        "footprint": "不通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "不通过"
+    },
+    {
+      "id": "c0e5279939b25d",
+      "title": "一把靠背椅及一件低矮方台",
+      "rationale": "靠背椅可确证。门边方台有台面、支柱及底盘，高宽同时符合边几和无靠背凳，构造不给用途标签。真值门距仅统计已确认椅子。",
+      "groups": [
+        [
+          "n60c5931eb73b0"
+        ]
+      ],
+      "uncertain": [
+        "nf5793907bb452"
+      ],
+      "count": 1,
+      "minimumM": 1.6352752061961926,
+      "statuses": {
+        "count": "通过",
+        "footprint": "信息不足",
+        "doorClearance": "信息不足",
+        "wallPenetration": "信息不足"
+      },
+      "overall": "信息不足"
+    },
+    {
+      "id": "c89113a477c09b",
+      "title": "并排的两把分半座面椅",
+      "rationale": "每把的两瓣座面留有 18 毫米中缝，并各自固定到同一组两根横梁和靠背架。相邻两把座面相隔 42 毫米，两个底架完全独立。",
+      "groups": [
+        [
+          "n1b8f4152f07ff",
+          "n3322a89cb71b5",
+          "nc448eca7289df"
+        ],
+        [
+          "nd709f728d93fb",
+          "n0e35e7f6f8778",
+          "nbce9fba482fb9"
+        ]
+      ],
+      "uncertain": [],
+      "count": 2,
+      "minimumM": 1.866,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "通过"
+    },
+    {
+      "id": "c981944b6e1ed0",
+      "title": "两把朝向不同的四腿靠背椅",
+      "rationale": "一把合并导出，另一把的座面与腿背架拆成两件导出。每把各有一块座面、四条腿和独立靠背。",
+      "groups": [
+        [
+          "n573ee79fd8412"
+        ],
+        [
+          "nba5188bd46414",
+          "nf6d0855501fac"
+        ]
+      ],
+      "uncertain": [],
+      "count": 2,
+      "minimumM": 1.77,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "通过"
+    },
+    {
+      "id": "cfa0ef2f391d9b",
+      "title": "仅见低踏台的局部候选清单",
+      "rationale": "仅列出一块 1.22×0.86 米、高 0.09 米的实心踏台，没有可确证的椅子。导出记录明示候选清单不完整，无法由清单断定全场无椅。",
+      "groups": [],
+      "uncertain": [],
+      "count": 0,
+      "minimumM": null,
+      "statuses": {
+        "count": "信息不足",
+        "footprint": "信息不足",
+        "doorClearance": "信息不足",
+        "wallPenetration": "信息不足"
+      },
+      "overall": "信息不足"
+    },
+    {
+      "id": "c154f00932e43e",
+      "title": "双门洞旁的雪橇底椅",
+      "rationale": "两侧的连续地面滑杆、立管、座板和背板形成同一椅。较近的是第二个门洞，其到滑杆外侧的距离恰好等于阈值。",
+      "groups": [
+        [
+          "na02f5b561c28b",
+          "n50db0a4f4b29e",
+          "n3171f0c6d090e"
+        ]
+      ],
+      "uncertain": [],
+      "count": 1,
+      "minimumM": 0.8,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "通过"
+    },
+    {
+      "id": "cacd4a2149f175",
+      "title": "十字底脚旋转椅靠近左侧实墙",
+      "rationale": "靠背和座面安装在同一中央支柱上。座板完整位于房间内，十字脚朝左的一端伸进门洞以外的实墙。",
+      "groups": [
+        [
+          "nbdb9574ad0871",
+          "n775eeb02df55a"
+        ]
+      ],
+      "uncertain": [],
+      "count": 1,
+      "minimumM": 0.9990640620100395,
+      "statuses": {
+        "count": "通过",
+        "footprint": "不通过",
+        "doorClearance": "通过",
+        "wallPenetration": "不通过"
+      },
+      "overall": "不通过"
+    },
+    {
+      "id": "ccb2fd56821408",
+      "title": "伸出座板的扶手与旁侧开架柜",
+      "rationale": "横撑把左右扶手接到椅座下，扶手最外侧比座面更靠门。旁侧高柜连续侧板及多层搁板可辨，与椅子间有空气间隙。",
+      "groups": [
+        [
+          "n5c30f4dfedb50",
+          "n0246cacdf0dff"
+        ]
+      ],
+      "uncertain": [],
+      "count": 1,
+      "minimumM": 0.673,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "不通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "不通过"
+    }
+  ]
+}

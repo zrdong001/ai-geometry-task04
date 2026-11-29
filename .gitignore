@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+# Local viewing copy with the supplied commercial recording.
+/家具摆放检查.mp4

@@ -1,0 +1,12 @@
+{
+  "files": {
+    "规则冻结.json": "3034424e6b3ca5b7f8e534bc90b5dd4db5cb07cbe2f043678e4349dab036ca0c",
+    "heldout.py": "50b917db36d75213bdbb58786e26a78bd3c62656955f0a3a6d14638bbc142a29",
+    "blind_input.json": "49a4cb880ed6516f30cc922ffee533dc9bdb2fee57b106a980d520f101211eac",
+    "reference.json": "e8ec832b967169fff3e84a05c5eb9872fe2335378dbc4afd5c1d2fe870e8c375",
+    "designed_inputs.json": "8564f30f66d8dd195fe934cd92e48072d381a9fac4988a7b924093b939a6678d",
+    "designed_truth.json": "c044385c807f3888c42c39882e2b9665379719d166bc28bba21d90f7331765ef",
+    "external_inputs.json": "9aec82f60a8240a8e79ea25509a79318d0f5c21bd1ede1fc856fa96ced6bb2c9",
+    "external_truth.json": "05d2d34e03a2c480a4f04257c02c794d01e66e341934fd5847ee08b4219ae3ad"
+  }
+}

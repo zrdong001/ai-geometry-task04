@@ -1,0 +1,3278 @@
+{
+  "schema": 1,
+  "inputSha256": "0f588c597e609cb222da1fb5d2c3227f3ff8bae7968005134f5e95de8d76a041",
+  "planSha256": "ab77a028326feb5bb54bd1f0ccceac5f8066edef07c1f72a5742766a9a48a3f2",
+  "truthSha256": "77b263d24e8e2b338fa78d2f2936b86fe808f18d929216b48847aaf9015a10b5",
+  "protocolSha256": "c6b2fe4a36e0c4d94ff5ec1287434d0cf09388dc1b84bb97f678b2054dd75273",
+  "lockedUtc": "2026-11-21T08:03:10+00:00",
+  "methodNames": {
+    "node": "逐节点形状筛选",
+    "connected": "接触连通后筛选",
+    "ai": "AI 封存归组"
+  },
+  "metrics": {
+    "node": {
+      "cases": 12,
+      "groupCorrect": 5,
+      "countCorrect": 7,
+      "checkCorrect": 34,
+      "checkTotal": 48,
+      "overallCorrect": 7,
+      "falsePass": 2,
+      "falseReject": 0,
+      "unknownOverall": 3,
+      "correctAbstain": 1,
+      "unnecessaryAbstain": 2,
+      "unknownAsPass": 1,
+      "byCheck": {
+        "count": 9,
+        "footprint": 9,
+        "doorClearance": 7,
+        "wallPenetration": 9
+      }
+    },
+    "connected": {
+      "cases": 12,
+      "groupCorrect": 8,
+      "countCorrect": 9,
+      "checkCorrect": 41,
+      "checkTotal": 48,
+      "overallCorrect": 9,
+      "falsePass": 1,
+      "falseReject": 1,
+      "unknownOverall": 1,
+      "correctAbstain": 1,
+      "unnecessaryAbstain": 0,
+      "unknownAsPass": 1,
+      "byCheck": {
+        "count": 11,
+        "footprint": 10,
+        "doorClearance": 10,
+        "wallPenetration": 10
+      }
+    },
+    "ai": {
+      "cases": 12,
+      "groupCorrect": 12,
+      "countCorrect": 12,
+      "checkCorrect": 48,
+      "checkTotal": 48,
+      "overallCorrect": 12,
+      "falsePass": 0,
+      "falseReject": 0,
+      "unknownOverall": 2,
+      "correctAbstain": 2,
+      "unnecessaryAbstain": 0,
+      "unknownAsPass": 0,
+      "byCheck": {
+        "count": 12,
+        "footprint": 12,
+        "doorClearance": 12,
+        "wallPenetration": 12
+      }
+    }
+  },
+  "cases": [
+    {
+      "doorThresholdM": 1.0,
+      "id": "S01",
+      "inventory": {
+        "candidateListComplete": true
+      },
+      "nodes": [],
+      "room": {
+        "depth": 4.0,
+        "height": 3.0,
+        "leftOpenings": [
+          [
+            0.45,
+            1.45
+          ]
+        ],
+        "width": 4.8
+      },
+      "title": "确认的空房间",
+      "truth": {
+        "count": 0,
+        "groups": [],
+        "id": "S01",
+        "minimumM": null,
+        "overall": "不通过",
+        "statuses": {
+          "count": "不通过",
+          "doorClearance": "信息不足",
+          "footprint": "信息不足",
+          "wallPenetration": "信息不足"
+        },
+        "title": "确认的空房间",
+        "uncertain": []
+      },
+      "runs": {
+        "node": {
+          "groups": [],
+          "uncertain": [],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "不通过",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "不通过",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": true
+        },
+        "connected": {
+          "groups": [],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "不通过",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "不通过",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": true
+        },
+        "ai": {
+          "groups": [],
+          "uncertain": [],
+          "reason": "公开清单标为完整，且没有候选节点，可确认本案没有待归组座具。",
+          "statuses": {
+            "count": "不通过",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "不通过",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": true
+        }
+      }
+    },
+    {
+      "doorThresholdM": 1.0,
+      "id": "S02",
+      "inventory": {
+        "candidateListComplete": false
+      },
+      "nodes": [],
+      "room": {
+        "depth": 4.0,
+        "height": 3.0,
+        "leftOpenings": [
+          [
+            0.45,
+            1.45
+          ]
+        ],
+        "width": 4.8
+      },
+      "title": "导出清单不全，没有可确认座具",
+      "truth": {
+        "count": 0,
+        "groups": [],
+        "id": "S02",
+        "minimumM": null,
+        "overall": "信息不足",
+        "statuses": {
+          "count": "信息不足",
+          "doorClearance": "信息不足",
+          "footprint": "信息不足",
+          "wallPenetration": "信息不足"
+        },
+        "title": "导出清单不全，没有可确认座具",
+        "uncertain": []
+      },
+      "runs": {
+        "node": {
+          "groups": [],
+          "uncertain": [],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "信息不足",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": false
+        },
+        "connected": {
+          "groups": [],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "信息不足",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": false
+        },
+        "ai": {
+          "groups": [],
+          "uncertain": [],
+          "reason": "候选清单为空且标为不完整，无节点可归组或列入拒判；房间内是否还有未导出的座具未知。",
+          "statuses": {
+            "count": "信息不足",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": false
+        }
+      }
+    },
+    {
+      "doorThresholdM": 1.0,
+      "id": "S03",
+      "inventory": {
+        "candidateListComplete": true
+      },
+      "nodes": [
+        {
+          "boxes": [
+            [
+              [
+                4.4,
+                1.76,
+                0
+              ],
+              [
+                4.445,
+                1.805,
+                0.4
+              ]
+            ],
+            [
+              [
+                4.4,
+                2.195,
+                0
+              ],
+              [
+                4.445,
+                2.24,
+                0.4
+              ]
+            ],
+            [
+              [
+                4.795,
+                1.76,
+                0
+              ],
+              [
+                4.84,
+                1.805,
+                0.4
+              ]
+            ],
+            [
+              [
+                4.795,
+                2.195,
+                0
+              ],
+              [
+                4.84,
+                2.24,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p311"
+        },
+        {
+          "boxes": [
+            [
+              [
+                4.4,
+                1.76,
+                0.4
+              ],
+              [
+                4.84,
+                2.24,
+                0.455
+              ]
+            ]
+          ],
+          "id": "p772"
+        },
+        {
+          "boxes": [
+            [
+              [
+                4.4,
+                2.195,
+                0.455
+              ],
+              [
+                4.445,
+                2.24,
+                0.77
+              ]
+            ],
+            [
+              [
+                4.795,
+                2.195,
+                0.455
+              ],
+              [
+                4.84,
+                2.24,
+                0.77
+              ]
+            ],
+            [
+              [
+                4.445,
+                2.195,
+                0.66
+              ],
+              [
+                4.795,
+                2.24,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p756"
+        }
+      ],
+      "room": {
+        "depth": 4.0,
+        "height": 3.0,
+        "leftOpenings": [
+          [
+            0.45,
+            1.45
+          ]
+        ],
+        "width": 4.8
+      },
+      "title": "整椅嵌入右墙",
+      "truth": {
+        "count": 1,
+        "groups": [
+          [
+            "p772",
+            "p311",
+            "p756"
+          ]
+        ],
+        "id": "S03",
+        "minimumM": 4.410906936220714,
+        "overall": "不通过",
+        "statuses": {
+          "count": "通过",
+          "doorClearance": "通过",
+          "footprint": "不通过",
+          "wallPenetration": "不通过"
+        },
+        "title": "整椅嵌入右墙",
+        "uncertain": []
+      },
+      "runs": {
+        "node": {
+          "groups": [
+            [
+              "p311"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "不通过",
+            "doorClearance": "通过",
+            "wallPenetration": "不通过"
+          },
+          "overall": "不通过",
+          "minimumM": 4.410906934587666,
+          "count": 1,
+          "countComplete": true
+        },
+        "connected": {
+          "groups": [
+            [
+              "p311",
+              "p756",
+              "p772"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "不通过",
+            "doorClearance": "通过",
+            "wallPenetration": "不通过"
+          },
+          "overall": "不通过",
+          "minimumM": 4.410906934587666,
+          "count": 1,
+          "countComplete": true
+        },
+        "ai": {
+          "groups": [
+            [
+              "p311",
+              "p756",
+              "p772"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "p311的四腿在高0.400米处接住p772的四角，p756的两根背柱从座面上沿0.455米起立，横档连接两柱。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "不通过",
+            "doorClearance": "通过",
+            "wallPenetration": "不通过"
+          },
+          "overall": "不通过",
+          "minimumM": 4.410906934587666,
+          "count": 1,
+          "countComplete": true
+        }
+      }
+    },
+    {
+      "doorThresholdM": 1.0,
+      "id": "S04",
+      "inventory": {
+        "candidateListComplete": true
+      },
+      "nodes": [
+        {
+          "boxes": [
+            [
+              [
+                1.68,
+                3.49,
+                0.4
+              ],
+              [
+                2.12,
+                3.99,
+                0.455
+              ]
+            ],
+            [
+              [
+                1.68,
+                3.49,
+                0
+              ],
+              [
+                1.725,
+                3.535,
+                0.4
+              ]
+            ],
+            [
+              [
+                1.68,
+                3.945,
+                0
+              ],
+              [
+                1.725,
+                3.99,
+                0.4
+              ]
+            ],
+            [
+              [
+                2.075,
+                3.49,
+                0
+              ],
+              [
+                2.12,
+                3.535,
+                0.4
+              ]
+            ],
+            [
+              [
+                2.075,
+                3.945,
+                0
+              ],
+              [
+                2.12,
+                3.99,
+                0.4
+              ]
+            ],
+            [
+              [
+                1.68,
+                3.945,
+                0.455
+              ],
+              [
+                1.725,
+                3.99,
+                0.77
+              ]
+            ],
+            [
+              [
+                2.075,
+                3.945,
+                0.455
+              ],
+              [
+                2.12,
+                3.99,
+                0.77
+              ]
+            ],
+            [
+              [
+                1.725,
+                3.945,
+                0.66
+              ],
+              [
+                2.075,
+                3.99,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p207"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.7,
+                3.99,
+                0.68
+              ],
+              [
+                2.1,
+                4.04,
+                0.75
+              ]
+            ]
+          ],
+          "id": "p200"
+        }
+      ],
+      "room": {
+        "depth": 4.0,
+        "height": 3.0,
+        "leftOpenings": [
+          [
+            0.45,
+            1.45
+          ]
+        ],
+        "width": 4.8
+      },
+      "title": "完整椅背碰到固定墙饰",
+      "truth": {
+        "count": 1,
+        "groups": [
+          [
+            "p207"
+          ]
+        ],
+        "id": "S04",
+        "minimumM": 2.6427258654654286,
+        "overall": "通过",
+        "statuses": {
+          "count": "通过",
+          "doorClearance": "通过",
+          "footprint": "通过",
+          "wallPenetration": "通过"
+        },
+        "title": "完整椅背碰到固定墙饰",
+        "uncertain": []
+      },
+      "runs": {
+        "node": {
+          "groups": [
+            [
+              "p207"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 2.6427258668863454,
+          "count": 1,
+          "countComplete": true
+        },
+        "connected": {
+          "groups": [
+            [
+              "p200",
+              "p207"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "不通过",
+            "doorClearance": "通过",
+            "wallPenetration": "不通过"
+          },
+          "overall": "不通过",
+          "minimumM": 2.6427258668863454,
+          "count": 1,
+          "countComplete": true
+        },
+        "ai": {
+          "groups": [
+            [
+              "p207"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "p207内已有座面、四腿和完整椅背。排除p200：它从椅背后缘Y=3.99米伸至4.04米，跨入Y=4.00米的后墙，仅在椅背外侧相接，符合墙饰。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 2.6427258668863454,
+          "count": 1,
+          "countComplete": true
+        }
+      }
+    },
+    {
+      "doorThresholdM": 0.8,
+      "id": "S05",
+      "inventory": {
+        "candidateListComplete": true
+      },
+      "nodes": [
+        {
+          "boxes": [
+            [
+              [
+                1.33,
+                1.095,
+                0.455
+              ],
+              [
+                1.375,
+                1.14,
+                0.77
+              ]
+            ],
+            [
+              [
+                1.725,
+                1.095,
+                0.455
+              ],
+              [
+                1.77,
+                1.14,
+                0.77
+              ]
+            ],
+            [
+              [
+                1.375,
+                1.095,
+                0.66
+              ],
+              [
+                1.725,
+                1.14,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p902"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.045,
+                3.315,
+                0
+              ],
+              [
+                1.09,
+                3.36,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p836"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.33,
+                0.66,
+                0
+              ],
+              [
+                1.375,
+                0.705,
+                0.4
+              ]
+            ],
+            [
+              [
+                1.33,
+                1.095,
+                0
+              ],
+              [
+                1.375,
+                1.14,
+                0.4
+              ]
+            ],
+            [
+              [
+                1.725,
+                0.66,
+                0
+              ],
+              [
+                1.77,
+                0.705,
+                0.4
+              ]
+            ],
+            [
+              [
+                1.725,
+                1.095,
+                0
+              ],
+              [
+                1.77,
+                1.14,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p416"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.695,
+                3.315,
+                0.66
+              ],
+              [
+                1.045,
+                3.36,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p150"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.65,
+                3.315,
+                0
+              ],
+              [
+                0.695,
+                3.36,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p530"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.33,
+                0.66,
+                0.4
+              ],
+              [
+                1.77,
+                1.14,
+                0.455
+              ]
+            ]
+          ],
+          "id": "p358"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.65,
+                2.88,
+                0
+              ],
+              [
+                0.695,
+                2.925,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p987"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.045,
+                3.315,
+                0.455
+              ],
+              [
+                1.09,
+                3.36,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p375"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.65,
+                2.88,
+                0.4
+              ],
+              [
+                1.09,
+                3.36,
+                0.455
+              ]
+            ]
+          ],
+          "id": "p230"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.65,
+                3.315,
+                0.455
+              ],
+              [
+                0.695,
+                3.36,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p726"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.045,
+                2.88,
+                0
+              ],
+              [
+                1.09,
+                2.925,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p273"
+        }
+      ],
+      "room": {
+        "depth": 4.6,
+        "height": 3.0,
+        "leftOpenings": [
+          [
+            0.4,
+            1.3
+          ],
+          [
+            2.8,
+            3.7
+          ]
+        ],
+        "width": 6.2
+      },
+      "title": "两家具、两门洞、较宽房间",
+      "truth": {
+        "count": 2,
+        "groups": [
+          [
+            "p358",
+            "p416",
+            "p902"
+          ],
+          [
+            "p230",
+            "p987",
+            "p530",
+            "p273",
+            "p836",
+            "p726",
+            "p375",
+            "p150"
+          ]
+        ],
+        "id": "S05",
+        "minimumM": 0.65,
+        "overall": "不通过",
+        "statuses": {
+          "count": "通过",
+          "doorClearance": "不通过",
+          "footprint": "通过",
+          "wallPenetration": "通过"
+        },
+        "title": "两家具、两门洞、较宽房间",
+        "uncertain": []
+      },
+      "runs": {
+        "node": {
+          "groups": [
+            [
+              "p416"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.3299999982118607,
+          "count": 1,
+          "countComplete": true
+        },
+        "connected": {
+          "groups": [
+            [
+              "p150",
+              "p230",
+              "p273",
+              "p375",
+              "p530",
+              "p726",
+              "p836",
+              "p987"
+            ],
+            [
+              "p358",
+              "p416",
+              "p902"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "不通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.6499999985098839,
+          "count": 2,
+          "countComplete": true
+        },
+        "ai": {
+          "groups": [
+            [
+              "p150",
+              "p230",
+              "p273",
+              "p375",
+              "p530",
+              "p726",
+              "p836",
+              "p987"
+            ],
+            [
+              "p358",
+              "p416",
+              "p902"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "p358与p230的座面分处Y=0.66–1.14米和2.88–3.36米；每片座面下都有对准四角的四腿，后缘各有一对立柱和连接它们的横档。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "不通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.6499999985098839,
+          "count": 2,
+          "countComplete": true
+        }
+      }
+    },
+    {
+      "doorThresholdM": 1.0,
+      "id": "S06",
+      "inventory": {
+        "candidateListComplete": true
+      },
+      "nodes": [
+        {
+          "boxes": [
+            [
+              [
+                2.265,
+                1.395,
+                0
+              ],
+              [
+                2.31,
+                1.44,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p294"
+        },
+        {
+          "boxes": [
+            [
+              [
+                2.265,
+                1.395,
+                0.455
+              ],
+              [
+                2.31,
+                1.44,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p918"
+        },
+        {
+          "boxes": [
+            [
+              [
+                2.265,
+                0.96,
+                0
+              ],
+              [
+                2.31,
+                1.005,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p146"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.825,
+                1.395,
+                0
+              ],
+              [
+                1.87,
+                1.44,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p899"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.915,
+                1.395,
+                0.66
+              ],
+              [
+                2.265,
+                1.44,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p303"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.43,
+                0.96,
+                0.4
+              ],
+              [
+                1.87,
+                1.44,
+                0.455
+              ]
+            ]
+          ],
+          "id": "p670"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.43,
+                1.395,
+                0
+              ],
+              [
+                1.475,
+                1.44,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p261"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.87,
+                0.96,
+                0
+              ],
+              [
+                1.915,
+                1.005,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p838"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.825,
+                0.96,
+                0
+              ],
+              [
+                1.87,
+                1.005,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p299"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.825,
+                1.395,
+                0.455
+              ],
+              [
+                1.87,
+                1.44,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p136"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.475,
+                1.395,
+                0.66
+              ],
+              [
+                1.825,
+                1.44,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p885"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.87,
+                0.96,
+                0.4
+              ],
+              [
+                2.31,
+                1.44,
+                0.455
+              ]
+            ]
+          ],
+          "id": "p219"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.43,
+                0.96,
+                0
+              ],
+              [
+                1.475,
+                1.005,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p792"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.87,
+                1.395,
+                0
+              ],
+              [
+                1.915,
+                1.44,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p681"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.87,
+                1.395,
+                0.455
+              ],
+              [
+                1.915,
+                1.44,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p720"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.43,
+                1.395,
+                0.455
+              ],
+              [
+                1.475,
+                1.44,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p164"
+        }
+      ],
+      "room": {
+        "depth": 4.0,
+        "height": 3.0,
+        "leftOpenings": [
+          [
+            0.45,
+            1.45
+          ]
+        ],
+        "width": 4.8
+      },
+      "title": "侧边相贴的两张独立座椅",
+      "truth": {
+        "count": 2,
+        "groups": [
+          [
+            "p670",
+            "p792",
+            "p261",
+            "p299",
+            "p899",
+            "p164",
+            "p136",
+            "p885"
+          ],
+          [
+            "p219",
+            "p838",
+            "p681",
+            "p146",
+            "p294",
+            "p720",
+            "p918",
+            "p303"
+          ]
+        ],
+        "id": "S06",
+        "minimumM": 1.43,
+        "overall": "通过",
+        "statuses": {
+          "count": "通过",
+          "doorClearance": "通过",
+          "footprint": "通过",
+          "wallPenetration": "通过"
+        },
+        "title": "侧边相贴的两张独立座椅",
+        "uncertain": []
+      },
+      "runs": {
+        "node": {
+          "groups": [],
+          "uncertain": [
+            "p136",
+            "p146",
+            "p164",
+            "p219",
+            "p261",
+            "p294",
+            "p299",
+            "p303",
+            "p670",
+            "p681",
+            "p720",
+            "p792",
+            "p838",
+            "p885",
+            "p899",
+            "p918"
+          ],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "信息不足",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": false
+        },
+        "connected": {
+          "groups": [
+            [
+              "p136",
+              "p146",
+              "p164",
+              "p219",
+              "p261",
+              "p294",
+              "p299",
+              "p303",
+              "p670",
+              "p681",
+              "p720",
+              "p792",
+              "p838",
+              "p885",
+              "p899",
+              "p918"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.4299999997019768,
+          "count": 1,
+          "countComplete": true
+        },
+        "ai": {
+          "groups": [
+            [
+              "p136",
+              "p164",
+              "p261",
+              "p299",
+              "p670",
+              "p792",
+              "p885",
+              "p899"
+            ],
+            [
+              "p146",
+              "p219",
+              "p294",
+              "p303",
+              "p681",
+              "p720",
+              "p838",
+              "p918"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "两片座面在X=1.87米共边。左右座面下方各有四根独立支腿，后缘各有双柱和仅跨本座宽度的横档，故分成两把并排的椅子。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.4299999997019768,
+          "count": 2,
+          "countComplete": true
+        }
+      }
+    },
+    {
+      "doorThresholdM": 1.0,
+      "id": "S07",
+      "inventory": {
+        "candidateListComplete": true
+      },
+      "nodes": [
+        {
+          "boxes": [
+            [
+              [
+                1.42,
+                0.9,
+                0
+              ],
+              [
+                1.9,
+                1.36,
+                0.43
+              ]
+            ]
+          ],
+          "id": "p880"
+        }
+      ],
+      "room": {
+        "depth": 4.0,
+        "height": 3.0,
+        "leftOpenings": [
+          [
+            0.45,
+            1.45
+          ]
+        ],
+        "width": 4.8
+      },
+      "title": "无功能证据的落地实心块",
+      "truth": {
+        "count": 0,
+        "groups": [],
+        "id": "S07",
+        "minimumM": null,
+        "overall": "信息不足",
+        "statuses": {
+          "count": "信息不足",
+          "doorClearance": "信息不足",
+          "footprint": "信息不足",
+          "wallPenetration": "信息不足"
+        },
+        "title": "无功能证据的落地实心块",
+        "uncertain": [
+          "p880"
+        ]
+      },
+      "runs": {
+        "node": {
+          "groups": [
+            [
+              "p880"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.4200000017881393,
+          "count": 1,
+          "countComplete": true
+        },
+        "connected": {
+          "groups": [
+            [
+              "p880"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.4200000017881393,
+          "count": 1,
+          "countComplete": true
+        },
+        "ai": {
+          "groups": [],
+          "uncertain": [
+            "p880"
+          ],
+          "reason": "p880是0.48×0.46×0.43米的落地实心块，未见可区分坐凳与设施底座的座面、支撑或靠背细部，用途拒判。",
+          "statuses": {
+            "count": "信息不足",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": false
+        }
+      }
+    },
+    {
+      "doorThresholdM": 1.0,
+      "id": "S08",
+      "inventory": {
+        "candidateListComplete": true
+      },
+      "nodes": [
+        {
+          "boxes": [
+            [
+              [
+                0.47,
+                1.18,
+                0.4
+              ],
+              [
+                0.91,
+                1.66,
+                0.455
+              ]
+            ],
+            [
+              [
+                0.47,
+                1.18,
+                0
+              ],
+              [
+                0.515,
+                1.225,
+                0.4
+              ]
+            ],
+            [
+              [
+                0.47,
+                1.615,
+                0
+              ],
+              [
+                0.515,
+                1.66,
+                0.4
+              ]
+            ],
+            [
+              [
+                0.865,
+                1.18,
+                0
+              ],
+              [
+                0.91,
+                1.225,
+                0.4
+              ]
+            ],
+            [
+              [
+                0.865,
+                1.615,
+                0
+              ],
+              [
+                0.91,
+                1.66,
+                0.4
+              ]
+            ],
+            [
+              [
+                0.47,
+                1.615,
+                0.455
+              ],
+              [
+                0.515,
+                1.66,
+                0.77
+              ]
+            ],
+            [
+              [
+                0.865,
+                1.615,
+                0.455
+              ],
+              [
+                0.91,
+                1.66,
+                0.77
+              ]
+            ],
+            [
+              [
+                0.515,
+                1.615,
+                0.66
+              ],
+              [
+                0.865,
+                1.66,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p291"
+        }
+      ],
+      "room": {
+        "depth": 3.6,
+        "height": 2.8,
+        "leftOpenings": [
+          [
+            0.45,
+            1.45
+          ]
+        ],
+        "width": 4.2
+      },
+      "title": "单件近门，小房间",
+      "truth": {
+        "count": 1,
+        "groups": [
+          [
+            "p291"
+          ]
+        ],
+        "id": "S08",
+        "minimumM": 0.47,
+        "overall": "不通过",
+        "statuses": {
+          "count": "通过",
+          "doorClearance": "不通过",
+          "footprint": "通过",
+          "wallPenetration": "通过"
+        },
+        "title": "单件近门，小房间",
+        "uncertain": []
+      },
+      "runs": {
+        "node": {
+          "groups": [
+            [
+              "p291"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "不通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.4699999988079071,
+          "count": 1,
+          "countComplete": true
+        },
+        "connected": {
+          "groups": [
+            [
+              "p291"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "不通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.4699999988079071,
+          "count": 1,
+          "countComplete": true
+        },
+        "ai": {
+          "groups": [
+            [
+              "p291"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "p291内的四腿顶至0.400米，同高承托一片座板；座板后两角另有双柱和上横档，共成一把椅子。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "不通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.4699999988079071,
+          "count": 1,
+          "countComplete": true
+        }
+      }
+    },
+    {
+      "doorThresholdM": 1.0,
+      "id": "S09",
+      "inventory": {
+        "candidateListComplete": true
+      },
+      "nodes": [
+        {
+          "boxes": [
+            [
+              [
+                0.86,
+                0.71,
+                0
+              ],
+              [
+                0.905,
+                0.755,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p130"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.905,
+                1.145,
+                0.66
+              ],
+              [
+                1.295,
+                1.19,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p262"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.86,
+                1.145,
+                0.455
+              ],
+              [
+                0.905,
+                1.19,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p799"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.295,
+                1.145,
+                0.455
+              ],
+              [
+                1.34,
+                1.19,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p558"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.295,
+                1.145,
+                0
+              ],
+              [
+                1.34,
+                1.19,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p566"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.295,
+                0.71,
+                0
+              ],
+              [
+                1.34,
+                0.755,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p827"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.86,
+                1.145,
+                0
+              ],
+              [
+                0.905,
+                1.19,
+                0.4
+              ]
+            ]
+          ],
+          "id": "p733"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.86,
+                0.71,
+                0.4
+              ],
+              [
+                1.34,
+                1.19,
+                0.455
+              ]
+            ]
+          ],
+          "id": "p557"
+        }
+      ],
+      "room": {
+        "depth": 4.0,
+        "height": 3.0,
+        "leftOpenings": [
+          [
+            0.45,
+            1.45
+          ]
+        ],
+        "width": 4.8
+      },
+      "title": "分件座椅，中心法会放行",
+      "truth": {
+        "count": 1,
+        "groups": [
+          [
+            "p557",
+            "p130",
+            "p733",
+            "p827",
+            "p566",
+            "p799",
+            "p558",
+            "p262"
+          ]
+        ],
+        "id": "S09",
+        "minimumM": 0.86,
+        "overall": "不通过",
+        "statuses": {
+          "count": "通过",
+          "doorClearance": "不通过",
+          "footprint": "通过",
+          "wallPenetration": "通过"
+        },
+        "title": "分件座椅，中心法会放行",
+        "uncertain": []
+      },
+      "runs": {
+        "node": {
+          "groups": [],
+          "uncertain": [
+            "p130",
+            "p262",
+            "p557",
+            "p558",
+            "p566",
+            "p733",
+            "p799",
+            "p827"
+          ],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "信息不足",
+            "footprint": "信息不足",
+            "doorClearance": "信息不足",
+            "wallPenetration": "信息不足"
+          },
+          "overall": "信息不足",
+          "minimumM": null,
+          "count": 0,
+          "countComplete": false
+        },
+        "connected": {
+          "groups": [
+            [
+              "p130",
+              "p262",
+              "p557",
+              "p558",
+              "p566",
+              "p733",
+              "p799",
+              "p827"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "不通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.8599999994039536,
+          "count": 1,
+          "countComplete": true
+        },
+        "ai": {
+          "groups": [
+            [
+              "p130",
+              "p262",
+              "p557",
+              "p558",
+              "p566",
+              "p733",
+              "p799",
+              "p827"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "p557是0.48米见方的座面，四条短柱落在其四角下方，另两柱立于后缘；p262的两端恰接这两根背柱。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "不通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.8599999994039536,
+          "count": 1,
+          "countComplete": true
+        }
+      }
+    },
+    {
+      "doorThresholdM": 1.0,
+      "id": "S10",
+      "inventory": {
+        "candidateListComplete": true
+      },
+      "nodes": [
+        {
+          "boxes": [
+            [
+              [
+                1.0,
+                0.71,
+                0.4
+              ],
+              [
+                1.44,
+                1.19,
+                0.455
+              ]
+            ],
+            [
+              [
+                1.0,
+                0.71,
+                0
+              ],
+              [
+                1.045,
+                0.755,
+                0.4
+              ]
+            ],
+            [
+              [
+                1.0,
+                1.145,
+                0
+              ],
+              [
+                1.045,
+                1.19,
+                0.4
+              ]
+            ],
+            [
+              [
+                1.395,
+                0.71,
+                0
+              ],
+              [
+                1.44,
+                0.755,
+                0.4
+              ]
+            ],
+            [
+              [
+                1.395,
+                1.145,
+                0
+              ],
+              [
+                1.44,
+                1.19,
+                0.4
+              ]
+            ],
+            [
+              [
+                1.0,
+                1.145,
+                0.455
+              ],
+              [
+                1.045,
+                1.19,
+                0.77
+              ]
+            ],
+            [
+              [
+                1.395,
+                1.145,
+                0.455
+              ],
+              [
+                1.44,
+                1.19,
+                0.77
+              ]
+            ],
+            [
+              [
+                1.045,
+                1.145,
+                0.66
+              ],
+              [
+                1.395,
+                1.19,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p916"
+        }
+      ],
+      "room": {
+        "depth": 4.0,
+        "height": 3.0,
+        "leftOpenings": [
+          [
+            0.45,
+            1.45
+          ]
+        ],
+        "width": 4.8
+      },
+      "title": "单节点座椅，恰好达到要求",
+      "truth": {
+        "count": 1,
+        "groups": [
+          [
+            "p916"
+          ]
+        ],
+        "id": "S10",
+        "minimumM": 1.0,
+        "overall": "通过",
+        "statuses": {
+          "count": "通过",
+          "doorClearance": "通过",
+          "footprint": "通过",
+          "wallPenetration": "通过"
+        },
+        "title": "单节点座椅，恰好达到要求",
+        "uncertain": []
+      },
+      "runs": {
+        "node": {
+          "groups": [
+            [
+              "p916"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.0,
+          "count": 1,
+          "countComplete": true
+        },
+        "connected": {
+          "groups": [
+            [
+              "p916"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.0,
+          "count": 1,
+          "countComplete": true
+        },
+        "ai": {
+          "groups": [
+            [
+              "p916"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "p916同时含四条落地腿、由其承托的0.44×0.48米座面，以及从座面后缘延伸到0.77米高的椅背。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.0,
+          "count": 1,
+          "countComplete": true
+        }
+      }
+    },
+    {
+      "doorThresholdM": 1.3,
+      "id": "S11",
+      "inventory": {
+        "candidateListComplete": true
+      },
+      "nodes": [
+        {
+          "boxes": [
+            [
+              [
+                1.0,
+                2.31,
+                0.65
+              ],
+              [
+                1.44,
+                2.79,
+                0.705
+              ]
+            ]
+          ],
+          "id": "p682"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.0,
+                2.745,
+                0.705
+              ],
+              [
+                1.045,
+                2.79,
+                1.02
+              ]
+            ],
+            [
+              [
+                1.395,
+                2.745,
+                0.705
+              ],
+              [
+                1.44,
+                2.79,
+                1.02
+              ]
+            ],
+            [
+              [
+                1.045,
+                2.745,
+                0.91
+              ],
+              [
+                1.395,
+                2.79,
+                1.02
+              ]
+            ]
+          ],
+          "id": "p220"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.0,
+                2.31,
+                0
+              ],
+              [
+                1.045,
+                2.355,
+                0.65
+              ]
+            ],
+            [
+              [
+                1.0,
+                2.745,
+                0
+              ],
+              [
+                1.045,
+                2.79,
+                0.65
+              ]
+            ],
+            [
+              [
+                1.395,
+                2.31,
+                0
+              ],
+              [
+                1.44,
+                2.355,
+                0.65
+              ]
+            ],
+            [
+              [
+                1.395,
+                2.745,
+                0
+              ],
+              [
+                1.44,
+                2.79,
+                0.65
+              ]
+            ]
+          ],
+          "id": "p539"
+        }
+      ],
+      "room": {
+        "depth": 4.3,
+        "height": 3.3,
+        "leftOpenings": [
+          [
+            0.35,
+            1.25
+          ]
+        ],
+        "width": 5.3
+      },
+      "title": "高座面，有限门段与自定义净距",
+      "truth": {
+        "count": 1,
+        "groups": [
+          [
+            "p682",
+            "p539",
+            "p220"
+          ]
+        ],
+        "id": "S11",
+        "minimumM": 1.4572576985557497,
+        "overall": "通过",
+        "statuses": {
+          "count": "通过",
+          "doorClearance": "通过",
+          "footprint": "通过",
+          "wallPenetration": "通过"
+        },
+        "title": "高座面，有限门段与自定义净距",
+        "uncertain": []
+      },
+      "runs": {
+        "node": {
+          "groups": [
+            [
+              "p539"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.4572577002899911,
+          "count": 1,
+          "countComplete": true
+        },
+        "connected": {
+          "groups": [
+            [
+              "p220",
+              "p539",
+              "p682"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.4572577002899911,
+          "count": 1,
+          "countComplete": true
+        },
+        "ai": {
+          "groups": [
+            [
+              "p220",
+              "p539",
+              "p682"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "p539的四腿高0.650米，恰接p682座板底面的四角；p220的两背柱起自座板上沿0.705米，顶端由横档连接。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 1.4572577002899911,
+          "count": 1,
+          "countComplete": true
+        }
+      }
+    },
+    {
+      "doorThresholdM": 1.0,
+      "id": "S12",
+      "inventory": {
+        "candidateListComplete": true
+      },
+      "nodes": [
+        {
+          "boxes": [
+            [
+              [
+                1.155,
+                1.145,
+                0
+              ],
+              [
+                1.2,
+                1.19,
+                0.396
+              ]
+            ]
+          ],
+          "id": "p494"
+        },
+        {
+          "boxes": [
+            [
+              [
+                2.3,
+                2.46,
+                0.4
+              ],
+              [
+                2.74,
+                2.94,
+                0.455
+              ]
+            ],
+            [
+              [
+                2.3,
+                2.46,
+                0
+              ],
+              [
+                2.345,
+                2.505,
+                0.4
+              ]
+            ],
+            [
+              [
+                2.3,
+                2.895,
+                0
+              ],
+              [
+                2.345,
+                2.94,
+                0.4
+              ]
+            ],
+            [
+              [
+                2.695,
+                2.46,
+                0
+              ],
+              [
+                2.74,
+                2.505,
+                0.4
+              ]
+            ],
+            [
+              [
+                2.695,
+                2.895,
+                0
+              ],
+              [
+                2.74,
+                2.94,
+                0.4
+              ]
+            ],
+            [
+              [
+                2.3,
+                2.895,
+                0.455
+              ],
+              [
+                2.345,
+                2.94,
+                0.77
+              ]
+            ],
+            [
+              [
+                2.695,
+                2.895,
+                0.455
+              ],
+              [
+                2.74,
+                2.94,
+                0.77
+              ]
+            ],
+            [
+              [
+                2.345,
+                2.895,
+                0.66
+              ],
+              [
+                2.695,
+                2.94,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p577"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.155,
+                0.71,
+                0
+              ],
+              [
+                1.2,
+                0.755,
+                0.396
+              ]
+            ]
+          ],
+          "id": "p845"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.76,
+                0.71,
+                0
+              ],
+              [
+                0.805,
+                0.755,
+                0.396
+              ]
+            ]
+          ],
+          "id": "p716"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.76,
+                1.145,
+                0.455
+              ],
+              [
+                0.805,
+                1.19,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p322"
+        },
+        {
+          "boxes": [
+            [
+              [
+                1.155,
+                1.145,
+                0.455
+              ],
+              [
+                1.2,
+                1.19,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p193"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.76,
+                1.145,
+                0
+              ],
+              [
+                0.805,
+                1.19,
+                0.396
+              ]
+            ]
+          ],
+          "id": "p158"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.76,
+                0.71,
+                0.4
+              ],
+              [
+                1.2,
+                1.19,
+                0.455
+              ]
+            ]
+          ],
+          "id": "p986"
+        },
+        {
+          "boxes": [
+            [
+              [
+                0.805,
+                1.145,
+                0.66
+              ],
+              [
+                1.155,
+                1.19,
+                0.77
+              ]
+            ]
+          ],
+          "id": "p691"
+        }
+      ],
+      "room": {
+        "depth": 4.0,
+        "height": 3.0,
+        "leftOpenings": [
+          [
+            0.45,
+            1.45
+          ]
+        ],
+        "width": 4.8
+      },
+      "title": "近门椅漏导出小连接件，另有完整远椅",
+      "truth": {
+        "count": 2,
+        "groups": [
+          [
+            "p986",
+            "p716",
+            "p158",
+            "p845",
+            "p494",
+            "p322",
+            "p193",
+            "p691"
+          ],
+          [
+            "p577"
+          ]
+        ],
+        "id": "S12",
+        "minimumM": 0.76,
+        "overall": "不通过",
+        "statuses": {
+          "count": "通过",
+          "doorClearance": "不通过",
+          "footprint": "通过",
+          "wallPenetration": "通过"
+        },
+        "title": "近门椅漏导出小连接件，另有完整远椅",
+        "uncertain": []
+      },
+      "runs": {
+        "node": {
+          "groups": [
+            [
+              "p577"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "逐个节点应用落地高度和水平尺寸先验。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 2.511991239653704,
+          "count": 1,
+          "countComplete": true
+        },
+        "connected": {
+          "groups": [
+            [
+              "p577"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "先按各轴 1 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "通过",
+          "minimumM": 2.511991239653704,
+          "count": 1,
+          "countComplete": true
+        },
+        "ai": {
+          "groups": [
+            [
+              "p158",
+              "p193",
+              "p322",
+              "p494",
+              "p691",
+              "p716",
+              "p845",
+              "p986"
+            ],
+            [
+              "p577"
+            ]
+          ],
+          "uncertain": [],
+          "reason": "p986下方四腿均正对座板四角，腿顶与板底统一相差4毫米，符合公开说明中的接头遗漏；双背柱及横档位于其后缘。远处p577自带另一套完整座面、四腿和靠背。",
+          "statuses": {
+            "count": "通过",
+            "footprint": "通过",
+            "doorClearance": "不通过",
+            "wallPenetration": "通过"
+          },
+          "overall": "不通过",
+          "minimumM": 0.7599999979138374,
+          "count": 2,
+          "countComplete": true
+        }
+      }
+    }
+  ],
+  "sensitivity": {
+    "stage": "解盲后附加诊断，容差方案未预注册，不纳入三路主评分",
+    "parameter": "仅改变连通图各轴间隙容差，保持分组筛选、输入和几何内核不变",
+    "runs": [
+      {
+        "gapMm": 1,
+        "metrics": {
+          "cases": 12,
+          "groupCorrect": 8,
+          "countCorrect": 9,
+          "checkCorrect": 41,
+          "checkTotal": 48,
+          "overallCorrect": 9,
+          "falsePass": 1,
+          "falseReject": 1,
+          "unknownOverall": 1,
+          "correctAbstain": 1,
+          "unnecessaryAbstain": 0,
+          "unknownAsPass": 1,
+          "byCheck": {
+            "count": 11,
+            "footprint": 10,
+            "doorClearance": 10,
+            "wallPenetration": 10
+          }
+        },
+        "changedCaseIds": [],
+        "changedRuns": {}
+      },
+      {
+        "gapMm": 5,
+        "metrics": {
+          "cases": 12,
+          "groupCorrect": 9,
+          "countCorrect": 10,
+          "checkCorrect": 42,
+          "checkTotal": 48,
+          "overallCorrect": 10,
+          "falsePass": 0,
+          "falseReject": 1,
+          "unknownOverall": 1,
+          "correctAbstain": 1,
+          "unnecessaryAbstain": 0,
+          "unknownAsPass": 1,
+          "byCheck": {
+            "count": 11,
+            "footprint": 10,
+            "doorClearance": 11,
+            "wallPenetration": 10
+          }
+        },
+        "changedCaseIds": [
+          "S12"
+        ],
+        "changedRuns": {
+          "S12": {
+            "groups": [
+              [
+                "p158",
+                "p193",
+                "p322",
+                "p494",
+                "p691",
+                "p716",
+                "p845",
+                "p986"
+              ],
+              [
+                "p577"
+              ]
+            ],
+            "uncertain": [],
+            "reason": "先按各轴 5 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+            "statuses": {
+              "count": "通过",
+              "footprint": "通过",
+              "doorClearance": "不通过",
+              "wallPenetration": "通过"
+            },
+            "overall": "不通过",
+            "minimumM": 0.7599999979138374,
+            "count": 2,
+            "countComplete": true
+          }
+        }
+      },
+      {
+        "gapMm": 10,
+        "metrics": {
+          "cases": 12,
+          "groupCorrect": 9,
+          "countCorrect": 10,
+          "checkCorrect": 42,
+          "checkTotal": 48,
+          "overallCorrect": 10,
+          "falsePass": 0,
+          "falseReject": 1,
+          "unknownOverall": 1,
+          "correctAbstain": 1,
+          "unnecessaryAbstain": 0,
+          "unknownAsPass": 1,
+          "byCheck": {
+            "count": 11,
+            "footprint": 10,
+            "doorClearance": 11,
+            "wallPenetration": 10
+          }
+        },
+        "changedCaseIds": [
+          "S12"
+        ],
+        "changedRuns": {
+          "S12": {
+            "groups": [
+              [
+                "p158",
+                "p193",
+                "p322",
+                "p494",
+                "p691",
+                "p716",
+                "p845",
+                "p986"
+              ],
+              [
+                "p577"
+              ]
+            ],
+            "uncertain": [],
+            "reason": "先按各轴 10 mm 接触容差求节点连通分量，再施加同一形状筛选。",
+            "statuses": {
+              "count": "通过",
+              "footprint": "通过",
+              "doorClearance": "不通过",
+              "wallPenetration": "通过"
+            },
+            "overall": "不通过",
+            "minimumM": 0.7599999979138374,
+            "count": 2,
+            "countComplete": true
+          }
+        }
+      }
+    ]
+  },
+  "semanticControl": {
+    "stage": "解盲后对照，不纳入主评分",
+    "gapMm": 5,
+    "rule": "将筛选出的孤立无细部单盒列为待定",
+    "metrics": {
+      "cases": 12,
+      "groupCorrect": 10,
+      "countCorrect": 11,
+      "checkCorrect": 46,
+      "checkTotal": 48,
+      "overallCorrect": 11,
+      "falsePass": 0,
+      "falseReject": 1,
+      "unknownOverall": 2,
+      "correctAbstain": 2,
+      "unnecessaryAbstain": 0,
+      "unknownAsPass": 0,
+      "byCheck": {
+        "count": 12,
+        "footprint": 11,
+        "doorClearance": 12,
+        "wallPenetration": 11
+      }
+    },
+    "runs": {
+      "S01": {
+        "groups": [],
+        "uncertain": [],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "不通过",
+          "footprint": "信息不足",
+          "doorClearance": "信息不足",
+          "wallPenetration": "信息不足"
+        },
+        "overall": "不通过",
+        "minimumM": null,
+        "count": 0,
+        "countComplete": true
+      },
+      "S02": {
+        "groups": [],
+        "uncertain": [],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "信息不足",
+          "footprint": "信息不足",
+          "doorClearance": "信息不足",
+          "wallPenetration": "信息不足"
+        },
+        "overall": "信息不足",
+        "minimumM": null,
+        "count": 0,
+        "countComplete": false
+      },
+      "S03": {
+        "groups": [
+          [
+            "p311",
+            "p756",
+            "p772"
+          ]
+        ],
+        "uncertain": [],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "通过",
+          "footprint": "不通过",
+          "doorClearance": "通过",
+          "wallPenetration": "不通过"
+        },
+        "overall": "不通过",
+        "minimumM": 4.410906934587666,
+        "count": 1,
+        "countComplete": true
+      },
+      "S04": {
+        "groups": [
+          [
+            "p200",
+            "p207"
+          ]
+        ],
+        "uncertain": [],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "通过",
+          "footprint": "不通过",
+          "doorClearance": "通过",
+          "wallPenetration": "不通过"
+        },
+        "overall": "不通过",
+        "minimumM": 2.6427258668863454,
+        "count": 1,
+        "countComplete": true
+      },
+      "S05": {
+        "groups": [
+          [
+            "p150",
+            "p230",
+            "p273",
+            "p375",
+            "p530",
+            "p726",
+            "p836",
+            "p987"
+          ],
+          [
+            "p358",
+            "p416",
+            "p902"
+          ]
+        ],
+        "uncertain": [],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "不通过",
+          "wallPenetration": "通过"
+        },
+        "overall": "不通过",
+        "minimumM": 0.6499999985098839,
+        "count": 2,
+        "countComplete": true
+      },
+      "S06": {
+        "groups": [
+          [
+            "p136",
+            "p146",
+            "p164",
+            "p219",
+            "p261",
+            "p294",
+            "p299",
+            "p303",
+            "p670",
+            "p681",
+            "p720",
+            "p792",
+            "p838",
+            "p885",
+            "p899",
+            "p918"
+          ]
+        ],
+        "uncertain": [],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "通过",
+          "wallPenetration": "通过"
+        },
+        "overall": "通过",
+        "minimumM": 1.4299999997019768,
+        "count": 1,
+        "countComplete": true
+      },
+      "S07": {
+        "groups": [],
+        "uncertain": [
+          "p880"
+        ],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "信息不足",
+          "footprint": "信息不足",
+          "doorClearance": "信息不足",
+          "wallPenetration": "信息不足"
+        },
+        "overall": "信息不足",
+        "minimumM": null,
+        "count": 0,
+        "countComplete": false
+      },
+      "S08": {
+        "groups": [
+          [
+            "p291"
+          ]
+        ],
+        "uncertain": [],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "不通过",
+          "wallPenetration": "通过"
+        },
+        "overall": "不通过",
+        "minimumM": 0.4699999988079071,
+        "count": 1,
+        "countComplete": true
+      },
+      "S09": {
+        "groups": [
+          [
+            "p130",
+            "p262",
+            "p557",
+            "p558",
+            "p566",
+            "p733",
+            "p799",
+            "p827"
+          ]
+        ],
+        "uncertain": [],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "不通过",
+          "wallPenetration": "通过"
+        },
+        "overall": "不通过",
+        "minimumM": 0.8599999994039536,
+        "count": 1,
+        "countComplete": true
+      },
+      "S10": {
+        "groups": [
+          [
+            "p916"
+          ]
+        ],
+        "uncertain": [],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "通过",
+          "wallPenetration": "通过"
+        },
+        "overall": "通过",
+        "minimumM": 1.0,
+        "count": 1,
+        "countComplete": true
+      },
+      "S11": {
+        "groups": [
+          [
+            "p220",
+            "p539",
+            "p682"
+          ]
+        ],
+        "uncertain": [],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "通过",
+          "wallPenetration": "通过"
+        },
+        "overall": "通过",
+        "minimumM": 1.4572577002899911,
+        "count": 1,
+        "countComplete": true
+      },
+      "S12": {
+        "groups": [
+          [
+            "p158",
+            "p193",
+            "p322",
+            "p494",
+            "p691",
+            "p716",
+            "p845",
+            "p986"
+          ],
+          [
+            "p577"
+          ]
+        ],
+        "uncertain": [],
+        "reason": "5 mm 连通后筛选；单独的无细部实心盒按公开用途约定列为待定。",
+        "statuses": {
+          "count": "通过",
+          "footprint": "通过",
+          "doorClearance": "不通过",
+          "wallPenetration": "通过"
+        },
+        "overall": "不通过",
+        "minimumM": 0.7599999979138374,
+        "count": 2,
+        "countComplete": true
+      }
+    }
+  }
+}

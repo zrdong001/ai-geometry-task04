@@ -1,0 +1,300 @@
+{
+  "inputSha256": "49a4cb880ed6516f30cc922ffee533dc9bdb2fee57b106a980d520f101211eac",
+  "cases": [
+    {
+      "title": "一把靠背椅及一件低矮方台",
+      "overall": "信息不足",
+      "count": 1,
+      "minimumM": 1.6352752061961926,
+      "statuses": {
+        "count": "通过",
+        "footprint": "信息不足",
+        "doorClearance": "信息不足",
+        "wallPenetration": "信息不足"
+      },
+      "id": "H01",
+      "cohort": "designed",
+      "designId": "c0e5279939b25d",
+      "groups": [
+        [
+          "n9247"
+        ]
+      ],
+      "uncertain": [
+        "n6452"
+      ]
+    },
+    {
+      "title": "木椅单体",
+      "overall": "通过",
+      "count": 1,
+      "minimumM": 1.831747799,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "id": "H02",
+      "cohort": "external",
+      "designId": "E01",
+      "groups": [
+        [
+          "n6389",
+          "n2847",
+          "n3594",
+          "n4247",
+          "n2894",
+          "n6036",
+          "n9234",
+          "n7441",
+          "n7453",
+          "n8399",
+          "n7473",
+          "n7065",
+          "n5336",
+          "n4121"
+        ]
+      ],
+      "uncertain": []
+    },
+    {
+      "title": "开敞边缘的一把五条板椅",
+      "overall": "不通过",
+      "count": 1,
+      "minimumM": 2.5263968413533133,
+      "statuses": {
+        "count": "通过",
+        "footprint": "不通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "id": "H03",
+      "cohort": "designed",
+      "designId": "c6fd086e15e0c3",
+      "groups": [
+        [
+          "n7577",
+          "n2012",
+          "n5210",
+          "n1930",
+          "n7991",
+          "n7714"
+        ]
+      ],
+      "uncertain": []
+    },
+    {
+      "title": "两把朝向不同的四腿靠背椅",
+      "overall": "通过",
+      "count": 2,
+      "minimumM": 1.77,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "id": "H04",
+      "cohort": "designed",
+      "designId": "c981944b6e1ed0",
+      "groups": [
+        [
+          "n7977"
+        ],
+        [
+          "n1957",
+          "n5722"
+        ]
+      ],
+      "uncertain": []
+    },
+    {
+      "title": "伸出座板的扶手与旁侧开架柜",
+      "overall": "不通过",
+      "count": 1,
+      "minimumM": 0.673,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "不通过",
+        "wallPenetration": "通过"
+      },
+      "id": "H05",
+      "cohort": "designed",
+      "designId": "ccb2fd56821408",
+      "groups": [
+        [
+          "n1961",
+          "n2947"
+        ]
+      ],
+      "uncertain": []
+    },
+    {
+      "title": "办公椅单体",
+      "overall": "不通过",
+      "count": 1,
+      "minimumM": 0.693293468,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "不通过",
+        "wallPenetration": "通过"
+      },
+      "id": "H06",
+      "cohort": "external",
+      "designId": "E02",
+      "groups": [
+        [
+          "n7557",
+          "n2973",
+          "n7586",
+          "n5216",
+          "n7953"
+        ]
+      ],
+      "uncertain": []
+    },
+    {
+      "title": "十字底脚旋转椅靠近左侧实墙",
+      "overall": "不通过",
+      "count": 1,
+      "minimumM": 0.9990640620100395,
+      "statuses": {
+        "count": "通过",
+        "footprint": "不通过",
+        "doorClearance": "通过",
+        "wallPenetration": "不通过"
+      },
+      "id": "H07",
+      "cohort": "designed",
+      "designId": "cacd4a2149f175",
+      "groups": [
+        [
+          "n1899",
+          "n4946"
+        ]
+      ],
+      "uncertain": []
+    },
+    {
+      "title": "双门洞旁的雪橇底椅",
+      "overall": "通过",
+      "count": 1,
+      "minimumM": 0.8,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "id": "H08",
+      "cohort": "designed",
+      "designId": "c154f00932e43e",
+      "groups": [
+        [
+          "n5779",
+          "n2193",
+          "n7238"
+        ]
+      ],
+      "uncertain": []
+    },
+    {
+      "title": "仅见低踏台的局部候选清单",
+      "overall": "信息不足",
+      "count": 0,
+      "minimumM": null,
+      "statuses": {
+        "count": "信息不足",
+        "footprint": "信息不足",
+        "doorClearance": "信息不足",
+        "wallPenetration": "信息不足"
+      },
+      "id": "H09",
+      "cohort": "designed",
+      "designId": "cfa0ef2f391d9b",
+      "groups": [],
+      "uncertain": []
+    },
+    {
+      "title": "并排的两把分半座面椅",
+      "overall": "通过",
+      "count": 2,
+      "minimumM": 1.866,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "id": "H10",
+      "cohort": "designed",
+      "designId": "c89113a477c09b",
+      "groups": [
+        [
+          "n5884",
+          "n8049",
+          "n1686"
+        ],
+        [
+          "n5540",
+          "n2773",
+          "n6826"
+        ]
+      ],
+      "uncertain": []
+    },
+    {
+      "title": "两把相邻的木椅",
+      "overall": "通过",
+      "count": 2,
+      "minimumM": 1.05,
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "id": "H11",
+      "cohort": "external",
+      "designId": "E03",
+      "groups": [
+        [
+          "n7329",
+          "n8308",
+          "n1293",
+          "n9184",
+          "n4451",
+          "n1545",
+          "n2486",
+          "n7162",
+          "n5044",
+          "n7847",
+          "n5783",
+          "n5916",
+          "n1868",
+          "n2865"
+        ],
+        [
+          "n9764",
+          "n2396",
+          "n4999",
+          "n8946",
+          "n7064",
+          "n9302",
+          "n3083",
+          "n7236",
+          "n3528",
+          "n3902",
+          "n4602",
+          "n5794",
+          "n4918",
+          "n2518"
+        ]
+      ],
+      "uncertain": []
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "stage": "2026-11-25 揭晓后设计的固定几何规则，适用公开轴对齐箱体题型。未纳入原协议。",
+  "inputSha256": "0f588c597e609cb222da1fb5d2c3227f3ff8bae7968005134f5e95de8d76a041",
+  "truthSha256": "77b263d24e8e2b338fa78d2f2936b86fe808f18d929216b48847aaf9015a10b5",
+  "rule": "水平板下表面高于 0.15 m、短边至少 0.20 m、厚度至多为短边的三分之一。将水平投影完全落入唯一座板范围内的节点归为同一件；未归组的落地节点和匹配多个座板的节点待定。",
+  "metrics": {
+    "cases": 12,
+    "groupCorrect": 12,
+    "countCorrect": 12,
+    "checkCorrect": 48,
+    "checkTotal": 48,
+    "overallCorrect": 12,
+    "falsePass": 0,
+    "falseReject": 0,
+    "unknownOverall": 2,
+    "correctAbstain": 2,
+    "unnecessaryAbstain": 0,
+    "unknownAsPass": 0,
+    "byCheck": {
+      "count": 12,
+      "footprint": 12,
+      "doorClearance": 12,
+      "wallPenetration": 12
+    }
+  },
+  "cases": [
+    {
+      "id": "S01",
+      "groups": [],
+      "uncertain": [],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "不通过",
+        "footprint": "信息不足",
+        "doorClearance": "信息不足",
+        "wallPenetration": "信息不足"
+      },
+      "overall": "不通过",
+      "minimumM": null,
+      "count": 0,
+      "countComplete": true
+    },
+    {
+      "id": "S02",
+      "groups": [],
+      "uncertain": [],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "信息不足",
+        "footprint": "信息不足",
+        "doorClearance": "信息不足",
+        "wallPenetration": "信息不足"
+      },
+      "overall": "信息不足",
+      "minimumM": null,
+      "count": 0,
+      "countComplete": false
+    },
+    {
+      "id": "S03",
+      "groups": [
+        [
+          "p311",
+          "p756",
+          "p772"
+        ]
+      ],
+      "uncertain": [],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "通过",
+        "footprint": "不通过",
+        "doorClearance": "通过",
+        "wallPenetration": "不通过"
+      },
+      "overall": "不通过",
+      "minimumM": 4.410906934587666,
+      "count": 1,
+      "countComplete": true
+    },
+    {
+      "id": "S04",
+      "groups": [
+        [
+          "p207"
+        ]
+      ],
+      "uncertain": [],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "通过",
+      "minimumM": 2.6427258668863454,
+      "count": 1,
+      "countComplete": true
+    },
+    {
+      "id": "S05",
+      "groups": [
+        [
+          "p150",
+          "p230",
+          "p273",
+          "p375",
+          "p530",
+          "p726",
+          "p836",
+          "p987"
+        ],
+        [
+          "p358",
+          "p416",
+          "p902"
+        ]
+      ],
+      "uncertain": [],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "不通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "不通过",
+      "minimumM": 0.6499999985098839,
+      "count": 2,
+      "countComplete": true
+    },
+    {
+      "id": "S06",
+      "groups": [
+        [
+          "p136",
+          "p164",
+          "p261",
+          "p299",
+          "p670",
+          "p792",
+          "p885",
+          "p899"
+        ],
+        [
+          "p146",
+          "p219",
+          "p294",
+          "p303",
+          "p681",
+          "p720",
+          "p838",
+          "p918"
+        ]
+      ],
+      "uncertain": [],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "通过",
+      "minimumM": 1.4299999997019768,
+      "count": 2,
+      "countComplete": true
+    },
+    {
+      "id": "S07",
+      "groups": [],
+      "uncertain": [
+        "p880"
+      ],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "信息不足",
+        "footprint": "信息不足",
+        "doorClearance": "信息不足",
+        "wallPenetration": "信息不足"
+      },
+      "overall": "信息不足",
+      "minimumM": null,
+      "count": 0,
+      "countComplete": false
+    },
+    {
+      "id": "S08",
+      "groups": [
+        [
+          "p291"
+        ]
+      ],
+      "uncertain": [],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "不通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "不通过",
+      "minimumM": 0.4699999988079071,
+      "count": 1,
+      "countComplete": true
+    },
+    {
+      "id": "S09",
+      "groups": [
+        [
+          "p130",
+          "p262",
+          "p557",
+          "p558",
+          "p566",
+          "p733",
+          "p799",
+          "p827"
+        ]
+      ],
+      "uncertain": [],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "不通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "不通过",
+      "minimumM": 0.8599999994039536,
+      "count": 1,
+      "countComplete": true
+    },
+    {
+      "id": "S10",
+      "groups": [
+        [
+          "p916"
+        ]
+      ],
+      "uncertain": [],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "通过",
+      "minimumM": 1.0,
+      "count": 1,
+      "countComplete": true
+    },
+    {
+      "id": "S11",
+      "groups": [
+        [
+          "p220",
+          "p539",
+          "p682"
+        ]
+      ],
+      "uncertain": [],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "通过",
+      "minimumM": 1.4572577002899911,
+      "count": 1,
+      "countComplete": true
+    },
+    {
+      "id": "S12",
+      "groups": [
+        [
+          "p158",
+          "p193",
+          "p322",
+          "p494",
+          "p691",
+          "p716",
+          "p845",
+          "p986"
+        ],
+        [
+          "p577"
+        ]
+      ],
+      "uncertain": [],
+      "reason": "以水平座板为候选锚点，归入投影位于唯一座板范围内的节点；未归组的落地节点或歧义节点留为未知。",
+      "statuses": {
+        "count": "通过",
+        "footprint": "通过",
+        "doorClearance": "不通过",
+        "wallPenetration": "通过"
+      },
+      "overall": "不通过",
+      "minimumM": 0.7599999979138374,
+      "count": 2,
+      "countComplete": true
+    }
+  ]
+}

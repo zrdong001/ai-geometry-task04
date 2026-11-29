@@ -1,0 +1,57 @@
+{
+  "referenceSha256": "23cbf24e3046aa766ac0695a97c3192897526f3e9cc861e10f0b842f70959d0d",
+  "inputSha256": "107bb20c0e397461b31c63966d96ac03530d16b8aa97ad5ce2f599de8e8ffcc0",
+  "planSha256": "cc166541a5563297d9b9504996e74213a7e5877cec8d2dcc1281551c59e25e38",
+  "original": {
+    "statuses": {
+      "count": "通过",
+      "footprint": "通过",
+      "doorClearance": "不通过",
+      "wallPenetration": "通过"
+    },
+    "overall": "不通过",
+    "count": 1,
+    "minimumM": 0.4699997901916504,
+    "wallVolumeM3": 0.0
+  },
+  "splitAuto": {
+    "statuses": {
+      "count": "信息不足",
+      "footprint": "信息不足",
+      "doorClearance": "信息不足",
+      "wallPenetration": "信息不足"
+    },
+    "overall": "信息不足",
+    "count": 0,
+    "minimumM": null,
+    "wallVolumeM3": null
+  },
+  "splitReviewed": {
+    "statuses": {
+      "count": "通过",
+      "footprint": "信息不足",
+      "doorClearance": "不通过",
+      "wallPenetration": "信息不足"
+    },
+    "overall": "不通过",
+    "count": 1,
+    "minimumM": 0.4699997901916504,
+    "wallVolumeM3": 0.0
+  },
+  "chairGroupingMatches": true,
+  "inventoryMatches": false,
+  "fourChecksAndCountMatch": false,
+  "referenceMatchingChecks": [
+    "count",
+    "doorClearance"
+  ],
+  "splitAutoConfirmedCountComplete": false,
+  "splitReviewedConfirmedCountComplete": false,
+  "splitReviewedUncertain": [
+    "P002",
+    "P003"
+  ],
+  "splitReviewedChairVolumeM3": 0.025156983465021862,
+  "doorDistanceMatches": true,
+  "faceMultisetIdentical": true
+}

@@ -1,0 +1,214 @@
+{
+  "author": "Kenney",
+  "license": "CC0-1.0",
+  "assetPack": "Furniture Pack (1.0) Exclusive",
+  "publisherPage": "https://opengameart.org/content/furniture-kit",
+  "authorWebsite": "https://kenney.nl/assets/furniture-kit",
+  "archiveURL": "https://opengameart.org/sites/default/files/kenney_furniturePack.zip",
+  "archiveSha256": "68afa4e6dc8a53942379fb47f1e84ec735d46b77bb1c1ceb968e245693dde067",
+  "sourceFileSha256": {
+    "License.txt": "f2e61608341204c8e28650702cdff7c87c946aec4b8ef83096c8a5c16a52cd5f",
+    "chair.obj": "395ba37182de517f58a2b0993ffcf4ae01a858285e269191509c6e2f1fd406f2",
+    "chair.mtl": "dc0e8eeb2fef684cc9ab72e9532312ef8796c5035d3c5f23ba768ef6dae17806",
+    "chairCushion.obj": "afc684f28ab2e4ee3fe9cd59a92f03103e4f62c74ae785029fdd672fc6914cdd",
+    "chairCushion.mtl": "3bf3433451dfe3c96b9cbd080a2682dcdab4f25ce9cec87ff7576c5be7c14fe6",
+    "chairDesk.obj": "7c2f8d1dcc10149a231e87d695b28cec6673a9c05bf590d4cbb03b7093a38869",
+    "chairDesk.mtl": "986eecf24208fd2192b0aeec9402147dd6c43e9165b319a395fb0f0c211b51a6"
+  },
+  "geometry": {
+    "chair": {
+      "nativeBounds": [
+        [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.7,
+          2.0
+        ]
+      ],
+      "vertexCount": 76,
+      "triangleCount": 168,
+      "axisAlignedTriangles": 168,
+      "sourceGroups": [
+        "chair"
+      ],
+      "sourceMaterials": [
+        "wood"
+      ],
+      "sourceVolume": 4.527999999999996,
+      "nodeCount": 14,
+      "boxCount": 14,
+      "method": "exact_orthogonal_grid_volume_greedy_disjoint",
+      "volumeBoxes": 4.528
+    },
+    "chairCushion": {
+      "nativeBounds": [
+        [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.6,
+          2.0
+        ]
+      ],
+      "vertexCount": 90,
+      "triangleCount": 196,
+      "axisAlignedTriangles": 196,
+      "sourceGroups": [
+        "chairCushion"
+      ],
+      "sourceMaterials": [
+        "carpet",
+        "wood"
+      ],
+      "sourceVolume": 4.496000000000001,
+      "nodeCount": 14,
+      "boxCount": 14,
+      "method": "exact_orthogonal_grid_volume_greedy_disjoint",
+      "volumeBoxes": 4.4959999999999996
+    },
+    "chairDesk": {
+      "nativeBounds": [
+        [
+          -3.3495,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          6.076,
+          3.142991
+        ]
+      ],
+      "vertexCount": 292,
+      "triangleCount": 588,
+      "axisAlignedTriangles": 312,
+      "sourceGroups": [
+        "chair 1",
+        "chairDesk"
+      ],
+      "sourceMaterials": [
+        "carpet",
+        "metalMedium"
+      ],
+      "sourceVolume": 9.355035636450822,
+      "nodeCount": 5,
+      "boxCount": 42,
+      "method": "regular_voxel_midpoint_occupancy_plus_covering_boxes_within_material_connectivity_islands",
+      "gridShape": [
+        28,
+        51,
+        27
+      ],
+      "cellEdgeNativeUnits": [
+        0.11962500000000009,
+        0.11913725490196078,
+        0.11640707407407407
+      ],
+      "sourceIslands": 5,
+      "boxesByIsland": [
+        23,
+        1,
+        2,
+        9,
+        7
+      ],
+      "volumeSourceMesh": 9.355035636450822,
+      "occupiedVoxelVolume": 9.47626314102845,
+      "boxUnionVolume": 11.981367717875958,
+      "boxUnionVolumeVsMeshPercent": 28.073993338859495,
+      "boxUnionExtraVsOccupiedVoxelsPercent": 26.435574229691873,
+      "occupancyRecallOnVoxelGrid": 1.0
+    }
+  },
+  "scaleMetresPerSourceUnit": 0.2,
+  "scenes": [
+    [
+      "E01",
+      "木椅单体",
+      [
+        4.7,
+        4.3,
+        3
+      ],
+      [
+        [
+          0.45,
+          1.45
+        ]
+      ],
+      [
+        [
+          "chair",
+          90,
+          1.72,
+          2.08
+        ]
+      ]
+    ],
+    [
+      "E02",
+      "办公椅单体",
+      [
+        4.6,
+        4.0,
+        3
+      ],
+      [
+        [
+          0.5,
+          1.3
+        ]
+      ],
+      [
+        [
+          "chairDesk",
+          180,
+          0.64,
+          1.52
+        ]
+      ]
+    ],
+    [
+      "E03",
+      "两把相邻的木椅",
+      [
+        4.9,
+        3.8,
+        3
+      ],
+      [
+        [
+          1.04,
+          1.86
+        ]
+      ],
+      [
+        [
+          "chairCushion",
+          90,
+          1.05,
+          1.0
+        ],
+        [
+          "chair",
+          270,
+          1.11,
+          1.67
+        ]
+      ]
+    ]
+  ],
+  "reproduction": "python rebuild_external.py (Python 3.10+, standard library, offline)",
+  "sourceAxis": "Y up. Source X,Z become room X,Y before rotation. Floor minimum after rotation is translated to scene X,Y.",
+  "meaning": "Orthogonal models use exact disjoint cuboids, each a separate anonymous node. Different physical materials can share one cuboid if their boundary does not alter occupancy. Desk groups originate in source mesh group/material connectivity and contain multiple boxes. Score desk geometry as a box proxy. All references use source instance ownership and projected box unions.",
+  "selection": "Three scenes were chosen by fixture type before running either evaluator. chair is intentionally reused in E01/E03. All three source models are from one 2018 low-poly kit.",
+  "inputSha256": "9aec82f60a8240a8e79ea25509a79318d0f5c21bd1ede1fc856fa96ced6bb2c9",
+  "truthSha256": "05d2d34e03a2c480a4f04257c02c794d01e66e341934fd5847ee08b4219ae3ad"
+}

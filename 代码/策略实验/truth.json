@@ -1,0 +1,274 @@
+{
+  "cases": [
+    {
+      "count": 0,
+      "groups": [],
+      "id": "S01",
+      "minimumM": null,
+      "overall": "不通过",
+      "statuses": {
+        "count": "不通过",
+        "doorClearance": "信息不足",
+        "footprint": "信息不足",
+        "wallPenetration": "信息不足"
+      },
+      "title": "确认的空房间",
+      "uncertain": []
+    },
+    {
+      "count": 0,
+      "groups": [],
+      "id": "S02",
+      "minimumM": null,
+      "overall": "信息不足",
+      "statuses": {
+        "count": "信息不足",
+        "doorClearance": "信息不足",
+        "footprint": "信息不足",
+        "wallPenetration": "信息不足"
+      },
+      "title": "导出清单不全，没有可确认座具",
+      "uncertain": []
+    },
+    {
+      "count": 1,
+      "groups": [
+        [
+          "p772",
+          "p311",
+          "p756"
+        ]
+      ],
+      "id": "S03",
+      "minimumM": 4.410906936220714,
+      "overall": "不通过",
+      "statuses": {
+        "count": "通过",
+        "doorClearance": "通过",
+        "footprint": "不通过",
+        "wallPenetration": "不通过"
+      },
+      "title": "整椅嵌入右墙",
+      "uncertain": []
+    },
+    {
+      "count": 1,
+      "groups": [
+        [
+          "p207"
+        ]
+      ],
+      "id": "S04",
+      "minimumM": 2.6427258654654286,
+      "overall": "通过",
+      "statuses": {
+        "count": "通过",
+        "doorClearance": "通过",
+        "footprint": "通过",
+        "wallPenetration": "通过"
+      },
+      "title": "完整椅背碰到固定墙饰",
+      "uncertain": []
+    },
+    {
+      "count": 2,
+      "groups": [
+        [
+          "p358",
+          "p416",
+          "p902"
+        ],
+        [
+          "p230",
+          "p987",
+          "p530",
+          "p273",
+          "p836",
+          "p726",
+          "p375",
+          "p150"
+        ]
+      ],
+      "id": "S05",
+      "minimumM": 0.65,
+      "overall": "不通过",
+      "statuses": {
+        "count": "通过",
+        "doorClearance": "不通过",
+        "footprint": "通过",
+        "wallPenetration": "通过"
+      },
+      "title": "两家具、两门洞、较宽房间",
+      "uncertain": []
+    },
+    {
+      "count": 2,
+      "groups": [
+        [
+          "p670",
+          "p792",
+          "p261",
+          "p299",
+          "p899",
+          "p164",
+          "p136",
+          "p885"
+        ],
+        [
+          "p219",
+          "p838",
+          "p681",
+          "p146",
+          "p294",
+          "p720",
+          "p918",
+          "p303"
+        ]
+      ],
+      "id": "S06",
+      "minimumM": 1.43,
+      "overall": "通过",
+      "statuses": {
+        "count": "通过",
+        "doorClearance": "通过",
+        "footprint": "通过",
+        "wallPenetration": "通过"
+      },
+      "title": "侧边相贴的两张独立座椅",
+      "uncertain": []
+    },
+    {
+      "count": 0,
+      "groups": [],
+      "id": "S07",
+      "minimumM": null,
+      "overall": "信息不足",
+      "statuses": {
+        "count": "信息不足",
+        "doorClearance": "信息不足",
+        "footprint": "信息不足",
+        "wallPenetration": "信息不足"
+      },
+      "title": "无功能证据的落地实心块",
+      "uncertain": [
+        "p880"
+      ]
+    },
+    {
+      "count": 1,
+      "groups": [
+        [
+          "p291"
+        ]
+      ],
+      "id": "S08",
+      "minimumM": 0.47,
+      "overall": "不通过",
+      "statuses": {
+        "count": "通过",
+        "doorClearance": "不通过",
+        "footprint": "通过",
+        "wallPenetration": "通过"
+      },
+      "title": "单件近门，小房间",
+      "uncertain": []
+    },
+    {
+      "count": 1,
+      "groups": [
+        [
+          "p557",
+          "p130",
+          "p733",
+          "p827",
+          "p566",
+          "p799",
+          "p558",
+          "p262"
+        ]
+      ],
+      "id": "S09",
+      "minimumM": 0.86,
+      "overall": "不通过",
+      "statuses": {
+        "count": "通过",
+        "doorClearance": "不通过",
+        "footprint": "通过",
+        "wallPenetration": "通过"
+      },
+      "title": "分件座椅，中心法会放行",
+      "uncertain": []
+    },
+    {
+      "count": 1,
+      "groups": [
+        [
+          "p916"
+        ]
+      ],
+      "id": "S10",
+      "minimumM": 1.0,
+      "overall": "通过",
+      "statuses": {
+        "count": "通过",
+        "doorClearance": "通过",
+        "footprint": "通过",
+        "wallPenetration": "通过"
+      },
+      "title": "单节点座椅，恰好达到要求",
+      "uncertain": []
+    },
+    {
+      "count": 1,
+      "groups": [
+        [
+          "p682",
+          "p539",
+          "p220"
+        ]
+      ],
+      "id": "S11",
+      "minimumM": 1.4572576985557497,
+      "overall": "通过",
+      "statuses": {
+        "count": "通过",
+        "doorClearance": "通过",
+        "footprint": "通过",
+        "wallPenetration": "通过"
+      },
+      "title": "高座面，有限门段与自定义净距",
+      "uncertain": []
+    },
+    {
+      "count": 2,
+      "groups": [
+        [
+          "p986",
+          "p716",
+          "p158",
+          "p845",
+          "p494",
+          "p322",
+          "p193",
+          "p691"
+        ],
+        [
+          "p577"
+        ]
+      ],
+      "id": "S12",
+      "minimumM": 0.76,
+      "overall": "不通过",
+      "statuses": {
+        "count": "通过",
+        "doorClearance": "不通过",
+        "footprint": "通过",
+        "wallPenetration": "通过"
+      },
+      "title": "近门椅漏导出小连接件，另有完整远椅",
+      "uncertain": []
+    }
+  ],
+  "inputSha256": "0f588c597e609cb222da1fb5d2c3227f3ff8bae7968005134f5e95de8d76a041",
+  "reference": "设计者在构造场景时登记的归属，独立矩形边距与箱体交叠公式"
+}

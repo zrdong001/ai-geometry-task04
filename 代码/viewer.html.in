@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>家具摆放检查 · 第 04 题</title>
+<style>__BLUEPRINT_CSS__</style>
+</head>
+<body><main>
+<header>
+<div class="mast"><div class="brand">AI + GEOMETRY <span>/</span> TASK 04</div><nav class="entry-nav" aria-label="演示入口"><button id="formal-tab" type="button" aria-pressed="true">正式检查</button><button id="experiment-tab" type="button" aria-pressed="false">方法对照</button><a class="watch" href="./新椅盲测.html">新椅盲测</a><button class="watch" id="open-film" type="button">观看动画</button></nav></div>
+<div class="title-row"><div><h1 id="page-title">家具摆放检查</h1><p id="page-sub">模型 C · 原始房间与椅子</p></div><div class="overall" id="formal-outcome"><strong id="overall"></strong><span id="summary"></span></div></div>
+</header>
+<dialog id="film-player" aria-label="第04题演示视频">
+  <div class="film-tools"><span id="film-edition">家具摆放检查</span><form method="dialog"><button type="submit">关闭</button></form></div>
+  <video id="film-video" controls playsinline preload="none" aria-label="家具摆放检查动画">
+    <source src="./家具摆放检查.mp4" type="video/mp4">
+    <source src="./家具摆放检查_原创配乐提交版.mp4" type="video/mp4">
+  </video>
+</dialog>
+<div id="formal-work">
+<div class="grid">
+<section class="draftsheet" aria-label="场景与几何证据"><div class="plan-head"><h2>房间俯视图</h2><div class="tools" role="group" aria-label="平面图视野"><button id="view-full" aria-pressed="true">全景</button><button id="view-detail" aria-pressed="false">证据放大</button></div></div>
+<div class="sheet"><svg id="room-plan" role="img" aria-labelledby="plan-title plan-desc"><title id="plan-title">原始房间、椅子和门洞底边俯视图</title><desc id="plan-desc"></desc></svg></div>
+<div class="legend"><span><i class="swatch"></i>墙体</span><span><i class="swatch chair"></i>整椅占地</span><span><i class="swatch door"></i>门洞底边</span><span id="zone-legend"><i class="swatch zone"></i><span id="zone-caption">门洞净距阈值范围</span></span></div>
+</section>
+<aside class="audit" aria-label="四项检查"><section class="evidence" aria-live="polite"><div class="detail-head"><h2 id="evidence-title"></h2><strong class="metric" id="evidence-value"></strong></div><p id="evidence-note"></p></section>
+<div class="check-head"><h2>检查结果</h2><small>选择检查项</small></div><div class="checks" id="check-list"></div>
+<p class="formal">以地板前左角为原点，X 向右、Y 向后，长度单位为米。此视图使用原始摆位。</p>
+</aside></div>
+<section class="review"><button id="show-ai" aria-controls="ai-content" aria-expanded="false">AI 独立审查与双格式复核</button><div id="ai-content" class="review-content" hidden></div></section>
+</div>
+<section id="experiment-work" hidden aria-label="三种家具装配方法对照">
+<div class="exp-pick"><h2>同一组零件，怎样组成家具？</h2><div class="choose"><label for="exp-case">匿名案例</label><select id="exp-case"></select></div></div>
+<div class="exp-stage" id="exp-input">
+  <section class="exp-sheet" aria-label="匿名零件几何"><div class="exp-box-controls"><label>几何节点　<select id="exp-node" aria-label="突出显示匿名节点"></select></label><div class="tools" aria-label="部件投影"><button id="exp-top" type="button" aria-pressed="true">俯视</button><button id="exp-front" type="button" aria-pressed="false">正视</button></div></div>
+  <div class="sheet"><svg id="exp-diagram" aria-label="匿名节点几何投影" role="img"></svg></div><p id="exp-geom-readout" class="exp-source"></p></section>
+  <section class="exp-side" aria-label="输入条件"><ol class="flow-progress" aria-label="复核进度"><li>输入几何</li><li>AI 分组</li><li>独立核验</li></ol><dl class="exp-data" id="exp-input-data"></dl><div class="exp-actions"><button class="main-action" id="exp-ai">查看封存分组</button><button id="exp-reveal" disabled>揭晓三法与真值</button></div><p id="exp-phase" class="exp-phase" aria-live="polite"></p><div class="exp-box-controls" id="exp-color-controls" hidden><label>图中分组　<select id="exp-method"><option value="ai">AI 装配</option><option value="connected">接触连通</option><option value="node">逐节点</option><option value="truth">设计真值</option></select></label></div></section>
+</div>
+<section class="exp-panel" id="exp-plan" hidden><h2>AI 的封存判断</h2><div id="exp-plan-groups" class="exp-groups"></div><p id="exp-plan-reason"></p></section>
+<section class="exp-panel" id="exp-comparison" hidden><div class="exp-compare-heading"><h2 id="exp-case-title"></h2><button type="button" id="exp-score-tab" aria-controls="exp-score">查看全部案例汇总</button></div>
+<p id="exp-outcome"></p><div id="exp-result-table"></div><p id="exp-case-sensitivity" class="small" hidden></p><details id="exp-parts"><summary>查看各方法送入几何内核的部件分组</summary><div id="exp-parts-list"></div></details></section>
+<section class="exp-panel" id="exp-score" hidden><h2>全部案例的复核结果</h2><div id="exp-score-table"></div><div id="exp-lessons" class="exp-card"></div>
+<div class="exp-action-bottom"><button type="button" id="exp-example" hidden>打开差异案例</button><span id="exp-example-label"></span></div>
+<details id="exp-protocol"><summary>实验口径、来源与适用范围</summary><div id="exp-methods" class="exp-methods"></div><p id="exp-limits"></p><p class="exp-source" id="exp-digests"></p></details></section>
+</section>
+<noscript>请允许浏览器运行本地 JavaScript 以查看几何证据。</noscript>
+</main>
+<script id="inspection" type="application/json">__INSPECTION_DATA__</script>
+<script>
+(() => {
+  "use strict";
+  const {glb:r,obj:ai,validation,realGlb}=JSON.parse(document.getElementById("inspection").textContent);
+  const $=id=>document.getElementById(id);
+  const film = $("film-video");
+  $("open-film").addEventListener("click", () => {
+    $("film-player").showModal();
+    film.play().catch(() => {});
+  });
+  film.addEventListener("loadedmetadata", () => {
+    $("film-edition").textContent = decodeURIComponent(film.currentSrc).includes("原创配乐提交版")
+      ? "原创器乐《量线之间》" : "本地选曲 ·《We Never · 若如初见》完整音源从头播放";
+  });
+  $("film-player").addEventListener("close", () => film.pause());
+  const info=[
+    {id:"count",key:"count",name:"家具数量"},
+    {id:"footprint",key:"footprint",name:"地板边界"},
+    {id:"door",key:"doorClearance",name:"距门距离"},
+    {id:"wall",key:"wallPenetration",name:"穿入墙体"}
+  ];
+  const finite=Number.isFinite;
+  const num=(v,n=3)=>finite(v)?v.toFixed(n):"未知";
+  const length=v=>finite(v)?num(v)+" m":"未知";
+  const style=s=>s==="通过"?"pass":s==="不通过"?"fail":"unknown";
+  const firstViolation=info.find(o=>r.checks[o.key].status==="不通过");
+  let selected=(firstViolation||info[0]).id, detail=false;
+  const all=r.furniture, room=r.room;
+  const state=k=>r.checks[info.find(o=>o.id===k).key];
+  const polygonRings=g=>g?.type==="Polygon"?[g.coordinates]:g?.type==="MultiPolygon"?g.coordinates:[];
+  const flat=g=>polygonRings(g).flat(2);
+  const selectedChair=k=>{
+    if(!all.length)return null;
+    if(k==="footprint")return all.find(c=>c.inside===false)||all[0];
+    if(k==="wall")return all.find(c=>c.wallChecks?.some(w=>w.status==="不通过"))||all[0];
+    if(k==="door")return all.reduce((a,c)=>minimum(c)<minimum(a)?c:a);
+    return all[0];
+  };
+  const minimum=c=>Math.min(Infinity,...(c.doorChecks||[]).map(x=>x.distanceM).filter(finite));
+  $("zone-caption").textContent="距门洞底边 "+r.checks.doorClearance.thresholdM+" m 范围";
+  const nearest=c=>c?.doorChecks?.filter(x=>finite(x.distanceM)).sort((a,b)=>a.distanceM-b.distanceM)[0];
+  const nearestWall=c=>c?.wallChecks?.filter(x=>finite(x.distanceM)).sort((a,b)=>a.distanceM-b.distanceM)[0];
+  function measure(k){
+    const c=selectedChair(k), s=state(k);
+    if(k==="count")return "房间内 "+(s.count??"未知")+" 件家具";
+    if(k==="footprint")return c?"界外面积 "+num(c.outsideAreaM2)+" m²":"无家具占地数据";
+    if(k==="door")return "实测 "+length(s.minimumM)+"　要求 ≥ "+length(s.thresholdM);
+    return "最大交集体积 "+num(s.maxIntersectionVolumeM3,6)+" m³";
+  }
+  $("overall").className=style(r.overall);$("overall").textContent="总体"+r.overall;
+  const tally=info.reduce((a,o)=>{const s=r.checks[o.key].status;a[s]=(a[s]||0)+1;return a;},{});
+  $("summary").textContent=["通过","不通过","信息不足"].filter(k=>tally[k]).map(k=>tally[k]+" 项"+k).join(" · ");
+  const nodes=(parent,tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;parent.append(el);return el;};
+  info.forEach(o=>{
+    const b=nodes($("check-list"),"button","check");b.id="check-"+o.id;b.type="button";
+    const status=r.checks[o.key].status;
+    b.dataset.status=style(status);nodes(b,"b","",o.name);nodes(b,"span","verdict "+style(status),status);nodes(b,"span","measure",measure(o.id));
+    b.addEventListener("click",()=>{selected=o.id;update();});
+  });
+  function describe(){
+    const c=selectedChair(selected),s=state(selected),hit=nearest(c), wall=nearestWall(c);
+    const name=c?.label||"家具";
+    if(selected==="count")return ["数量要求",String(s.count??"未知")+" 件","本模型含一个房间。按题目口径，椅子计入家具；门、窗和画框不计入家具。房间至少需要 1 件家具。"];
+    if(selected==="footprint")return ["完整占地",num(c?.footprintAreaM2)+" m²",name+"所有部件沿竖直方向投影后取并集。与地板相减得到界外面积 "+num(c?.outsideAreaM2)+" m²；占地边缘到地板边界最近 "+length(c?.boundaryClearanceM)+"。"];
+    if(selected==="door")return ["门洞底边净距",length(hit?.distanceM),hit?(name+"占地边缘到最近门洞底边的最短平面距离为 "+length(hit.distanceM)+"。"+(hit.shortfallM>0?"距要求还差 "+length(hit.shortfallM)+"。":"达到至少 "+length(s.thresholdM)+" 的要求。")+" 线段两端按墙体开口取值。"):"缺少足够的门洞或家具几何。"];
+    return ["三维墙体交集",num(s.maxIntersectionVolumeM3,6)+" m³","逐面检查家具与墙体实体的三维交集。"+(c?.wallChecks||[]).map(w=>w.wallLabel+" "+num(w.intersectionVolumeM3,6)+" m³").join("，")+"。"+(wall?"离家具最近的是"+wall.wallLabel+"，表面间距 "+length(wall.distanceM)+"。":"")];
+  }
+  function update(){
+    for(const o of info)$("check-"+o.id).setAttribute("aria-pressed",String(o.id===selected));
+    const [head,value,note]=describe();$("evidence-title").textContent=head;$("evidence-value").textContent=value;$("evidence-value").className="metric "+style(state(selected).status);$("evidence-note").textContent=note;
+    $("view-full").setAttribute("aria-pressed",String(!detail));$("view-detail").setAttribute("aria-pressed",String(detail));$("zone-legend").hidden=selected!=="door";
+    draw(true);
+  }
+  $("view-full").onclick=()=>{detail=false;update();};$("view-detail").onclick=()=>{detail=true;update();};
+  const NS="http://www.w3.org/2000/svg";
+  const svg=(p,tag,attrs={},text)=>{const n=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(text!==undefined)n.textContent=text;p.append(n);return n;};
+  const extent=pts=>({x0:Math.min(...pts.map(p=>p[0])),x1:Math.max(...pts.map(p=>p[0])),y0:Math.min(...pts.map(p=>p[1])),y1:Math.max(...pts.map(p=>p[1]))});
+  const reduced=matchMedia("(prefers-reduced-motion: reduce)");
+  let camera=null, goal=null, travel=null, traceStart=0, traceKey="", scheduled=0;
+  function draw(animate=false,now=performance.now()){
+    const root=$("room-plan"),w=root.clientWidth,h=root.clientHeight;if(w<10||h<10)return;
+    root.setAttribute("viewBox","0 0 "+w+" "+h);
+    const c=selectedChair(selected),hit=nearest(c),door=room.doorways.find(d=>d.id===hit?.doorId);
+    const world=flat(room.floor).concat(room.walls.flatMap(s=>flat(s.footprint)),all.flatMap(s=>flat(s.footprint)));
+    if(!world.length)return;
+    let bounds=extent(world);
+    if(detail&&c){
+      let pts=flat(c.footprint);
+      if(selected==="door"&&door)pts=pts.concat(door.segment);
+      if(selected==="footprint"||selected==="wall"){
+        const f=extent(flat(room.floor)), range=extent(pts), distances=[Math.abs(range.x0-f.x0),Math.abs(range.x1-f.x1),Math.abs(range.y0-f.y0),Math.abs(range.y1-f.y1)];
+        const k=distances.indexOf(Math.min(...distances)), mid=[(range.x0+range.x1)/2,(range.y0+range.y1)/2];
+        mid[k<2?0:1]=[f.x0,f.x1,f.y0,f.y1][k];pts=pts.concat([mid]);
+      }
+      if(pts.length){bounds=extent(pts);bounds={x0:bounds.x0-.32,x1:bounds.x1+.32,y0:bounds.y0-.30,y1:bounds.y1+.30};}
+    }
+    const m={l:w<410?27:41,r:w<410?22:35,t:38,b:33},width=w-m.l-m.r,height=h-m.t-m.b;
+    const scale=Math.min(width/Math.max(.1,bounds.x1-bounds.x0),height/Math.max(.1,bounds.y1-bounds.y0));
+    const target=[m.l+(width-(bounds.x1-bounds.x0)*scale)/2-bounds.x0*scale,m.t+(height-(bounds.y1-bounds.y0)*scale)/2+bounds.y1*scale,scale];
+    const changed=!goal||target.some((v,i)=>Math.abs(v-goal[i])>.01);
+    if(changed){
+      travel=animate&&!reduced.matches&&camera?{from:camera.slice(),begin:now}:null;
+      goal=target;
+    }
+    if(travel&&!reduced.matches){
+      const t=Math.max(0,Math.min(1,(now-travel.begin)/340)),ease=1-(1-t)**3;
+      camera=goal.map((v,i)=>travel.from[i]+(v-travel.from[i])*ease);
+      if(t>=1)travel=null;
+    }else{camera=goal.slice();travel=null;}
+    const [ox,oy,sc]=camera;
+    const signature=selected+"/"+detail;
+    if(signature!==traceKey){traceStart=now+(travel?150:0);traceKey=signature;}
+    const traced=reduced.matches?1:Math.max(0,Math.min(1,(now-traceStart)/380));
+    const project=([x,y])=>[ox+x*sc,oy-y*sc];
+    const dpath=g=>polygonRings(g).map(poly=>poly.map(ring=>ring.map((p,i)=>(i?"L":"M")+project(p).join(",")).join("")+"Z").join("")).join("");
+    root.querySelector("[data-render]")?.remove();
+    const g=svg(root,"g",{"data-render":""}),defs=svg(g,"defs");
+    const pattern=svg(defs,"pattern",{id:"wall-hatch",width:7,height:7,patternUnits:"userSpaceOnUse",patternTransform:"rotate(40)"});
+    svg(pattern,"rect",{width:7,height:7,fill:"#2c4363"});svg(pattern,"path",{d:"M0 0V7",stroke:"#8faecb","stroke-width":1.15});
+    const clip=svg(defs,"clipPath",{id:"plot-clip"});svg(clip,"rect",{x:2,y:2,width:w-4,height:h-27});
+    const floorClip=svg(defs,"clipPath",{id:"floor-clip"});svg(floorClip,"path",{d:dpath(room.floor),"clip-rule":"evenodd"});
+    const inside=svg(g,"g",{"clip-path":"url(#plot-clip)"});
+    function shape(geo,fill,stroke,weight=1,dash=""){return svg(inside,"path",{d:dpath(geo),fill,stroke,"stroke-width":weight,"stroke-dasharray":dash,"fill-rule":"evenodd","stroke-linejoin":"round"});}
+    function line(group,a,b,color,width,dash=""){const [x1,y1]=project(a),[x2,y2]=project(b);return svg(group,"line",{x1,y1,x2,y2,stroke:color,"stroke-width":width,"stroke-dasharray":dash});}
+    function text(group,x,y,caption,anchor="start",color="#e1eefd",size=12){return svg(group,"text",{x,y,fill:color,"text-anchor":anchor,"font-size":size,"font-weight":550,"paint-order":"stroke",stroke:"#111f40","stroke-width":3.4,"stroke-linejoin":"round"},caption);}
+    shape(room.floor,"#203454",selected==="footprint"?"#a3eef2":"#9abbd7",selected==="footprint"?2.3:1.2);
+    const grid=svg(inside,"g",{"clip-path":"url(#floor-clip)"}),fb=extent(flat(room.floor));
+    const step=detail?.25:.5;
+    for(let x=Math.ceil(fb.x0/step)*step;x<=fb.x1+1e-6;x+=step)line(grid,[x,fb.y0],[x,fb.y1],"#4b6280",.65);
+    for(let y=Math.ceil(fb.y0/step)*step;y<=fb.y1+1e-6;y+=step)line(grid,[fb.x0,y],[fb.x1,y],"#4b6280",.65);
+    if(!detail){
+      const l=project([fb.x0,fb.y1])[0],rr=project([fb.x1,fb.y1])[0],yy=project([fb.x0,fb.y1])[1]-Math.max(17,sc*.24);
+      if(yy>15){
+        svg(g,"path",{d:"M"+l+" "+(yy-3)+"v7m0 -4H"+rr+"m0 -3v7",stroke:"#91b5d0",fill:"none","stroke-width":1});
+        text(g,(l+rr)/2,yy-3,length(fb.x1-fb.x0),"middle","#bed8ed",11);
+      }
+    }
+    if(selected==="door"){
+      const zone=svg(inside,"g",{"clip-path":"url(#floor-clip)"});
+      for(const dr of room.doorways){
+        const p=line(zone,...dr.segment,"#d7994b",2*sc*state("door").thresholdM);p.setAttribute("stroke-linecap","round");p.setAttribute("opacity",".22");
+      }
+    }
+    for(const wall of room.walls){const active=selected==="wall"&&wall.id===nearestWall(c)?.wallId;shape(wall.footprint,"url(#wall-hatch)",active?"#a3eef2":"#a4bfd8",active?2.6:1);}
+    for(const dr of room.doorways){
+      line(inside,...dr.segment,"#86e6ec",3);
+      for(const point of dr.segment){const [x,y]=project(point);svg(inside,"circle",{cx:x,cy:y,r:2.8,fill:"#86e6ec"});}
+    }
+    if(room.leafPlan){shape(room.leafPlan,"#324863","#85a2bf",1.1);if(detail){
+      const p=flat(room.leafPlan).reduce((a,b)=>a[0]>b[0]?a:b),[x,y]=project(p);
+      if(x<w-60&&y>22&&y<h-32)text(inside,x+5,y+5,"原位门扇","start","#c1d4e5",11);
+    }}
+    for(const ch of all){shape(ch.footprint,"#a77539","#ffd087",2);if(flat(ch.outside).length)shape(ch.outside,"#ab5d44","#ffb583",1.6);}
+    if(selected==="footprint"&&c?.floorBoundaryWitness?.length===2){
+      const [a,b]=c.floorBoundaryWitness;line(inside,a,b,"#a1ecdf",2.2,"4 3");
+      for(const p of [a,b]){const [x,y]=project(p);svg(inside,"circle",{cx:x,cy:y,r:3.5,fill:"#a1ecdf",stroke:"#112442","stroke-width":1});}
+    }
+    if(selected==="door"&&hit&&hit.furniturePoint&&hit.doorPoint) {
+      const {furniturePoint:a,doorPoint:b}=hit,[ax,ay]=project(a),[bx,by]=project(b);
+      line(inside,a,b,"#172840",5.5);line(inside,a,b,"#87aebc",1.1,"3 3");
+      const movingEnd=b.map((v,i)=>v+(a[i]-v)*traced);
+      const beam=line(inside,b,movingEnd,"#95f3f4",2.8);beam.id="witness-line";
+      svg(inside,"circle",{cx:ax,cy:ay,r:4,fill:"#ffc36f",stroke:"#112039","stroke-width":1.2});
+      svg(inside,"circle",{cx:bx,cy:by,r:4,fill:"#132641",stroke:"#a6f0f3","stroke-width":2});
+      const long=Math.abs(ax-bx)>68;
+      text(inside,long?(ax+bx)/2:Math.max(ax,bx)+8,(ay+by)/2+(long?-9:21),length(hit.distanceM),long?"middle":"start","#a5f6fa",14);
+    }
+    if(c&&flat(c.footprint).length){const b=extent(flat(c.footprint)),[x,y]=project([b.x1,b.y1]);const label=c.label||"椅子";text(inside,Math.min(w-8,x+7),Math.max(18,y+2),label,x+60<w?"start":"end","#ffca80");}
+    if(door&&selected==="door"){const [x,y]=project(door.segment[0]),[xe,ye]=project(door.segment[1]);text(inside,Math.max(8,Math.min(x,xe)+7),Math.max(y,ye)+16,"门洞底边","start","#9be9ee");}
+    const scaleMetres=sc>=170?.25:sc>=75?.5:1,bar=scaleMetres*sc,x=14,y=h-12;
+    svg(g,"path",{d:"M"+x+","+(y-5)+"v5h"+bar+"v-5",fill:"none",stroke:"#b1cbe3","stroke-width":1.5});
+    text(g,x+bar+7,y+1,String(scaleMetres)+" m");
+    text(g,w-12,y+1,"X → 右　Y ↑ 后","end","#b1cbe3",11);
+    $("plan-desc").textContent=$("evidence-note").textContent;
+    if(!scheduled&&(travel||(selected==="door"&&traced<1))){
+      scheduled=requestAnimationFrame(t=>{scheduled=0;draw(false,t);});
+    }
+  }
+  function buildReview(){
+    const container=$("ai-content"), metrics=nodes(container,"div","metrics");
+    const compare=[["OBJ 独立测量",ai.door.distanceM],["GLB 网格测量",r.checks.doorClearance.minimumM]];
+    for(const [label,value] of compare){const dl=nodes(metrics,"dl");nodes(dl,"dt","",label);nodes(dl,"dd","",length(value));}
+    const d=compare.every(([,v])=>finite(v))?Math.abs(compare[0][1]-compare[1][1]):null;
+    const keys={count:"count",footprint:"footprint",doorClearance:"door",wallPenetration:"wall"};
+    const localized=s=>({PASS:"通过",FAIL:"不通过",UNKNOWN:"信息不足"})[s]||s;
+    const agree=Object.entries(keys).every(([glb,obj])=>r.checks[glb].status===localized(ai.checks[obj].status));
+    if(d!==null)nodes(container,"p","",("门洞净距差 "+num(d*1000,4)+" mm。")+(agree&&d<=.001?"两种格式的四项判定一致，净距差在 1 mm 容差内。":!agree?"有判定差异，需核查几何与口径。":"净距差超出 1 mm 容差，需核查输入。"));
+    const example=validation.centerCounterexample;
+    const contrast=nodes(container,"p","");contrast.id="center-counterexample";
+    nodes(contrast,"strong","","合成对照　");
+    contrast.append("家具中心距门洞 "+length(example.centerDistanceM)+"，占地边缘距门洞 "+length(example.edgeDistanceM)+"。按 "+length(example.thresholdM)+" 检查，中心法会判通过，完整占地检查为不通过。");
+    if(validation.thresholdTrials?.length){
+      const trials=nodes(container,"p","");trials.id="threshold-trials";nodes(trials,"strong","","更改阈值　");
+      trials.append("保留原始房间和椅位，净距仍为 "+length(validation.thresholdTrials[0].measuredM)+"。按不同门槛复算："+validation.thresholdTrials.map(t=>length(t.thresholdM)+" "+t.status).join("，")+"。");
+    }
+    nodes(container,"p","",ai.method);
+    const reasons=Array.isArray(ai.reasoning)?ai.reasoning.filter(v=>typeof v==="string"):[];
+    if(reasons.length){const ul=nodes(container,"ol");for(const why of reasons)nodes(ul,"li","",why);}
+    if(ai.naive&&finite(ai.naive.valueM))nodes(container,"p","",ai.naive.label+"得到 "+length(ai.naive.valueM)+"（"+localized(ai.naive.verdict)+"）。");
+    if(ai.limitations)nodes(container,"p","small",ai.limitations);
+    nodes(container,"p","small","OBJ SHA-256　"+ai.sourceSha256);
+    const real=nodes(container,"section","exp-panel");real.id="real-glb-plan";
+    nodes(real,"h3","","原始 GLB 的匿名家具识别");
+    const groupNames=realGlb.groups.map(g=>"["+g.join(" + ")+"]").join("、")||"无";
+    nodes(real,"p","","从房间导出 "+realGlb.candidateCount+" 个非结构候选。AI 将 "+groupNames+" 归入家具，排除 "+realGlb.excluded.length+" 个节点，"+realGlb.uncertain.length+" 个待定。");
+    nodes(real,"p","",realGlb.reason.split("。")[0]+"。");
+    const checks=nodes(real,"p","");checks.id="real-glb-checks";
+    checks.textContent=info.map(o=>o.name+" "+realGlb.checks[o.key].status).join("　·　");
+    const realGap=realGlb.checks.doorClearance, clearance=nodes(real,"p","");clearance.id="real-glb-clearance";
+    nodes(clearance,"strong","","门洞净距 "+length(realGap.minimumM)+"　总体"+realGlb.overall+"。");
+    clearance.append(" 这一次使用原始三角网格实算，单列于合成案例评分之外。");
+    const trace=nodes(real,"details","");nodes(trace,"summary","","查看候选分配及输入指纹");
+    nodes(trace,"p","small","排除："+(realGlb.excluded.join("、")||"无")+"。待定："+(realGlb.uncertain.join("、")||"无")+"。");
+    nodes(trace,"p","small","匿名输入 SHA-256　"+realGlb.inputSha256+"　／　AI 计划 SHA-256　"+realGlb.planSha256);
+    const split=realGlb.split;
+    nodes(real,"h3","","同一把椅子分成多个节点");
+    nodes(real,"p","","保持原位与 "+split.faces+" 个三角面，把椅子拆成 "+split.fragments+" 个节点。自动筛选总体为「"+split.auto.overall+"」。新会话根据匿名几何组合椅子后，测得净距 "+length(split.review.minimumM)+"，总体为「"+split.review.overall+"」。");
+    nodes(real,"p","","还有 "+split.uncertain+" 个挂墙部件用途待定。房间整体的占地与穿墙两项仍为「信息不足」。");
+  }
+  $("show-ai").addEventListener("click",()=>{const p=$("ai-content");p.hidden=!p.hidden;$("show-ai").setAttribute("aria-expanded",String(!p.hidden));});
+  new ResizeObserver(()=>draw(false)).observe($("room-plan"));buildReview();update();
+})();
+</script><script>__EXPERIMENT_JS__</script></body></html>
